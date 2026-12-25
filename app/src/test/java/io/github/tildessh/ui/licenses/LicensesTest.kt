@@ -180,7 +180,7 @@ class LicensesTest {
 
     private companion object {
         /** Not shipped in the app. */
-        val BUILD_ONLY = setOf("agp", "junit")
+        val BUILD_ONLY = setOf("agp", "junit", "test-ext-junit", "test-runner")
 
         /** Catalog version to the start of its component's name and its label in a shared version line. */
         val LISTED_AS = mapOf(
