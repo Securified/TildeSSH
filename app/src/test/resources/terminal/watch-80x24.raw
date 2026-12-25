@@ -1,0 +1,4 @@
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ echo before
+[?2004lbefore
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ watch -d -n 1 "date -u +%T; cat notes.txt"
+[?2004l[?1049h[22;0;0t[1;24r(B[m[4l[?7h[H[2JEvery 1.0s: date -u +%T; cat notes.txt    example-host: Thu Jan  8 09:59:22 2026[3;1H09:59:22[4dnote 1: water the plants on day 3[5dnote 2: water the plants on day 6[6dnote 3: water the plants on day 9[7dnote 4: water the plants on day 12[8dnote 5: water the plants on day 15[9dnote 6: water the plants on day 18[10dnote 7: water the plants on day 21[11dnote 8: water the plants on day 24[12dnote 9: water the plants on day 27[24;80H[1;75H3[3;8H(B[0;7m3[24;80H(B[m[1;75H4[3;8H(B[0;7m4[24;80H(B[m[1;75H5[3;8H(B[0;7m5[24;80H(B[m[1;75H6[3;8H(B[0;7m6[24;80H(B[m[1;75H7[3;8H(B[0;7m7[24;80H(B[m[24;1H[?1049l[23;0;0t[?1l>[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ 

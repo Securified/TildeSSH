@@ -1,0 +1,175 @@
+== open
+  GNU nano 8.0                       notes.txt
+note 1: water the plants on day 3
+note 2: water the plants on day 6
+note 3: water the plants on day 9
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 6: water the plants on day 18
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+                                [ Read 9 lines ]
+^G Help      ^O Write Out ^F Where Is  ^K Cut       ^T Execute   ^C Location
+^X Exit      ^R Read File ^\ Replace   ^U Paste     ^J Justify   ^/ Go To Line
+== typed
+  GNU nano 8.0                       notes.txt                        Modified
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 3: water the plants on day 9
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 6: water the plants on day 18
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+^G Help      ^O Write Out ^F Where Is  ^K Cut       ^T Execute   ^C Location
+^X Exit      ^R Read File ^\ Replace   ^U Paste     ^J Justify   ^/ Go To Line
+== moved
+  GNU nano 8.0                       notes.txt                        Modified
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+^G Help      ^O Write Out ^F Where Is  ^K Cut       ^T Execute   ^C Location
+^X Exit      ^R Read File ^\ Replace   ^U Paste     ^J Justify   ^/ Go To Line
+== search
+  GNU nano 8.0                       notes.txt                        Modified
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+^G Help      ^O Write Out ^F Where Is  ^K Cut       ^T Execute   ^C Location
+^X Exit      ^R Read File ^\ Replace   ^U Paste     ^J Justify   ^/ Go To Line
+== sideways
+  GNU nano 8.0                       notes.txt                        Modified
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on
+
+
+
+
+
+< it sideways while typingday 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+^G Help      ^O Write Out ^F Where Is  ^K Cut       ^T Execute   ^C Location
+^X Exit      ^R Read File ^\ Replace   ^U Paste     ^J Justify   ^/ Go To Line
+== save-prompt
+  GNU nano 8.0                       notes.txt                        Modified
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on
+
+
+
+
+
+< it sideways while typingday 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+Save modified buffer?
+ Y Yes
+ N No           ^C Cancel
+== quit
+demo@box:~/demo$ echo before
+before
+demo@box:~/demo$ nano notes.txt
+demo@box:~/demo$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

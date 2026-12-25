@@ -1,0 +1,21 @@
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ ./box.sh
+[?2004l┌──────────┬─────┐
+│ UTF-8    │  1  │
+├──────────┼─────┤
+│ ▀▄█▌▐░▒▓ │ ⣿⠿  │
+└──────────┴─────┘
+╔═══╗ ╭───╮ ┏━━━┓
+║ a ║ │ b │ ┃ c ┃
+╚═══╝ ╰───╯ ┗━━━┛
+(0lqqqqqqqqqqwqqqqqk(B
+(0x(B line set(0 x(B  2  (0x
+(0tqqqqqqqqqqnqqqqqu
+x `afg~yz{|} x     x
+mqqqqqqqqqqvqqqqqj(B
+)0lqqqk lqqqk
+x 3 x x 3 x
+mqqqj mqqqj
+(0[1;33mqqq[0mqqq(B qqq
+café naïve Größe Привет ελληνικά → … € “quoted”
+café with a combining accent, äö end
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ 

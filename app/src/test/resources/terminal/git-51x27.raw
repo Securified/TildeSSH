@@ -1,0 +1,132 @@
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ cd ../repo
+[?2004l[?2004h[1;32mdemo@box[0m:[1;34m~/repo[0m$ git log
+[?2004l[?1h=[33mcommit b1c5daf1d52a0f5a2ee0f023ea8080aec1875a0c[m[33m ([m[1;36mHE[m [33m[m[33m[m[1;36mAD[m[33m -> [m[1;32mmain[m[33m)[m[m
+Author: Demo User <demo@example.com>[m
+Date:   Thu Jan 8 10:00:00 2026 +0000[m
+[m
+    Tidy up[m
+    [m
+    This is change number 8 of the sample history.[m
+[m
+[33mcommit 41da70d499df8aa4e462028b341c50fbac05a1b3[m[m
+Author: Demo User <demo@example.com>[m
+Date:   Wed Jan 7 10:00:00 2026 +0000[m
+[m
+    Reword the notes[m
+    [m
+    This is change number 7 of the sample history.[m
+[m
+[33mcommit 817f6994c34b1761ab53e7f541dfc317b0c89a1d[m[33m ([m[1;33mta[m [33m[m[33m[m[1;33mg: [m[1;33mv1.0[m[33m)[m[m
+Author: Demo User <demo@example.com>[m
+Date:   Tue Jan 6 10:00:00 2026 +0000[m
+[m
+    Add notes[m
+    [m
+    This is change number 6 of the sample history.[m
+[m
+:[K[K[33mcommit 7b604d63e5f4dc218f8180abbad78a01afd017d0[m[m
+Author: Demo User <demo@example.com>[m
+Date:   Mon Jan 5 10:00:00 2026 +0000[m
+[m
+    Stop at twenty[m
+    [m
+    This is change number 5 of the sample history.[m
+[m
+[33mcommit 97b0469a2860580ca86ee22a90fb873d59cd46d0[m[m
+Author: Demo User <demo@example.com>[m
+Date:   Sun Jan 4 10:00:00 2026 +0000[m
+[m
+    Print the name first[m
+    [m
+    This is change number 4 of the sample history.[m
+[m
+[33mcommit 05e5c3371456e33be8c3b7bb867402bcce3b8618[m[m
+Author: Demo User <demo@example.com>[m
+Date:   Sat Jan 3 10:00:00 2026 +0000[m
+[m
+    Keep the limit in one place[m
+    [m
+    This is change number 3 of the sample history.[m
+[m
+[33mcommit 10c5f5f8ffb7d7c27e1547a3d9cd0fac7a36a20c[m[m
+Author: Demo User <demo@example.com>[m
+:[K[K[HM[m
+[HM    This is change number 6 of the sample history.[m
+[HM    [m
+[HM    Add notes[m
+[HM[m
+[HMDate:   Tue Jan 6 10:00:00 2026 +0000[m
+[HMAuthor: Demo User <demo@example.com>[m
+[HM[33m[m[33m[m[1;33mg: [m[1;33mv1.0[m[33m)[m[m
+[HM[33mcommit 817f6994c34b1761ab53e7f541dfc317b0c89a1d[m[33m ([m[1;33mta[m[HM[m
+[HM    This is change number 7 of the sample history.[m
+[HM    [m
+[HM    Reword the notes[m
+[HM[m
+[HMDate:   Wed Jan 7 10:00:00 2026 +0000[m
+[HMAuthor: Demo User <demo@example.com>[m
+[HM[33mcommit 41da70d499df8aa4e462028b341c50fbac05a1b3[m[m
+[HM[m
+[HM    This is change number 8 of the sample history.[m
+[HM    [m
+[HM    Tidy up[m
+[HM[m
+[HMDate:   Thu Jan 8 10:00:00 2026 +0000[m
+[HMAuthor: Demo User <demo@example.com>[m
+[HM[33m[m[33m[m[1;36mAD[m[33m -> [m[1;32mmain[m[33m)[m[m
+[HM[33mcommit b1c5daf1d52a0f5a2ee0f023ea8080aec1875a0c[m[33m ([m[1;36mHE[m[27;1H[K:[K[K[33mcommit 7b604d63e5f4dc218f8180abbad78a01afd017d0[m[m
+:[K[KAuthor: Demo User <demo@example.com>[m
+:[K[K[?1l>[?2004h[1;32mdemo@box[0m:[1;34m~/repo[0m$ git --no-pager log --oneline --gra ph --decorate --stat -3
+[?2004l* [33mb1c5daf[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Tidy up
+[31m|[m  notes.txt | 1 [32m+[m
+[31m|[m  1 file changed, 1 insertion(+)
+* [33m41da70d[m Reword the notes
+[31m|[m  notes.txt | 1 [32m+[m
+[31m|[m  1 file changed, 1 insertion(+)
+* [33m817f699[m[33m ([m[1;33mtag: [m[1;33mv1.0[m[33m)[m Add notes
+[31m|[m  notes.txt | 1 [32m+[m
+[31m|[m  1 file changed, 1 insertion(+)
+[?2004h[1;32mdemo@box[0m:[1;34m~/repo[0m$ git -c core.pager='less -R' diff
+[?2004l[?1h=[1mdiff --git a/main.c b/main.c[m[m
+[1mindex cafaac6..9a68f5a 100644[m[m
+[1m--- a/main.c[m[m
+[1m+++ b/main.c[m[m
+[36m@@ -2,7 +2,7 @@[m[m
+ #include <stdio.h>[m[m
+ #include <string.h>[m[m
+ [m[m
+[31m-#define LIMIT 40[m[m
+[32m+[m[32m#define LIMIT 60[m[m
+ #define NAME "sample"[m[m
+ [m[m
+ static int add(int a, int b)[m[m
+[36m@@ -25,12 +25,11 @@[m [mint main(int argc, char **argv)[m[m
+     const char *name = argc > 1 ? argv[1] : NAME;[m[m
+ [m[m
+     if (strlen(name) > LIMIT) {[m[m
+[31m-        fprintf(stderr, "that name is too long, pl[m [31mease use a shorter one than this\n");[m[m
+[32m+[m[32m        fprintf(stderr, "the name is far too long,[m [32m[m[32m please use a shorter one than this\n");[m[m
+         return 1;[m[m
+     }[m[m
+     for (int i = 0; i < 10; i++) {[m[m
+         row(i * 10, i * 10 + 10);[m[m
+[31m-        total += i;   // TODO: explain[m[m
+:[K[K     }[m[m
+     while (total > 0) {[m[m
+         total -= 5;[m[m
+[1mdiff --git a/notes.txt b/notes.txt[m[m
+[1mindex d7716fd..4cb853f 100644[m[m
+[1m--- a/notes.txt[m[m
+[1m+++ b/notes.txt[m[m
+[36m@@ -1,8 +1,8 @@[m[m
+ change 1[m[m
+ change 2[m[m
+[31m-change 3[m[m
+[32m+[m[32mchange 3 (edited)[m[m
+ change 4[m[m
+[31m-change 5[m[m
+ change 6[m[m
+ change 7[m[m
+ change 8[m[m
+[32m+[m[32ma new last line[m[m
+[7m(END)[27m[K[K[?1l>[?2004h[1;32mdemo@box[0m:[1;34m~/repo[0m$ 

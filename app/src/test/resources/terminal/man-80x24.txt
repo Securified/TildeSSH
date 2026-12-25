@@ -1,0 +1,125 @@
+== open
+DEMO(1)                          Sample manual                         DEMO(1)
+
+NAME
+       demo - a made-up command used as sample text
+
+SYNOPSIS
+       demo [-a] [-n count] file ...
+
+DESCRIPTION
+       demo reads each file and prints a short summary of it.  It does nothing
+       useful; it exists so that a manual page with bold and underlined words
+       can be shown.
+
+OPTIONS
+       -a     Show all lines, including the empty ones.
+
+       -n count
+              Stop after count lines.  The default is ten.
+
+       -q     Say nothing at all.
+
+FILES
+       notes.txt
+/tmp/man.XXXXGLkjej
+== page-down
+FILES
+       notes.txt
+              A list of notes.
+
+       weather.txt
+              A made-up weather diary with one hundred and fifty lines.
+
+EXAMPLES
+       Show five lines of the diary:
+
+              demo -n 5 weather.txt
+
+       Show everything, quietly:
+
+              demo -a -q notes.txt
+
+EXIT STATUS
+       Zero when every file could be read, one otherwise.
+
+SEE ALSO
+       cat(1), less(1)
+
+demo 1.0                          2026-01-01                           DEMO(1)
+(END)
+== moved
+
+NAME
+       demo - a made-up command used as sample text
+
+SYNOPSIS
+       demo [-a] [-n count] file ...
+
+DESCRIPTION
+       demo reads each file and prints a short summary of it.  It does nothing
+       useful; it exists so that a manual page with bold and underlined words
+       can be shown.
+
+OPTIONS
+       -a     Show all lines, including the empty ones.
+
+       -n count
+              Stop after count lines.  The default is ten.
+
+       -q     Say nothing at all.
+
+FILES
+       notes.txt
+              A list of notes.
+:
+== search
+       -a     Show all lines, including the empty ones.
+
+       -n count
+              Stop after count lines.  The default is ten.
+
+       -q     Say nothing at all.
+
+FILES
+       notes.txt
+              A list of notes.
+
+       weather.txt
+              A made-up weather diary with one hundred and fifty lines.
+
+EXAMPLES
+       Show five lines of the diary:
+
+              demo -n 5 weather.txt
+
+       Show everything, quietly:
+
+              demo -a -q notes.txt
+
+:
+== quit
+demo@box:~/demo$ echo before
+before
+demo@box:~/demo$ man ./demo.1
+demo@box:~/demo$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

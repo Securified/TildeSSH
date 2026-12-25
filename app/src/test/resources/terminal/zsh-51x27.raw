@@ -1,0 +1,39 @@
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004heecho hello world[?2004l
+hello world
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004hlls[?2004l
+ [0m[01;31marchive.tar.gz[0m     report-february.txt
+ [01;32mbox.sh[0m             report-january.txt
+ [01;34mbuild[0m              report-june.txt
+ [01;32mcolors.sh[0m          report-march.txt
+ demo.1             report-may.txt
+ [01;34mdocs[0m               [01;32mrun.sh[0m
+ [01;32medit.sh[0m            [01;34msrc[0m
+ notes.txt          [01;36mstart[0m
+ [01;35mpicture.png[0m        [30;42mtmp[0m
+ [01;32mprogress.sh[0m       'two words.txt'
+ [01;32mregion.sh[0m          weather.txt
+ report-april.txt
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004hlsecho hello worldbworldiworldgworld world[15D[1C[?2004l
+hello big world
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004heecho one two three four five six s [Keeven eight nine ten eleven twelve thirteen fourteen [K  fifteen sixteen[A[A[1C[1C[1C[1C[1C[1C[1C[1C[1C[1Catwo three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10Cntwo three four five six seven eight nine ten eleven twelve thirteen fourt[1Ben fifteen sixteen[A[A[10Cdtwo three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10C two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10Catwo three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10C two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10Chtwo three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10Catwo three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10Cltwo three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10Cftwo three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[A[10C two three four five six seven eight nine ten eleven twelve thirt[1Ben fourteen fifteen sixteen[A[A[10C[2B[10D  X[?2004l
+one and a half two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteX
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004htthis line is given up[?2004l
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004hccat report-
+[0mreport-april.txt     report-june.txt    
+report-february.txt  report-march.txt   
+[Jreport-january.txt   [Jreport-may.txt     [J[3A[0m[27m[24m[0m[39m[17Ccat report-[K[0m[39mapril.txt
+[7mreport-april.txt   [0m  report-june.txt    [K
+report-february.txt  report-march.txt   [K
+[Jreport-january.txt   [Jreport-may.txt     [J[3A[0m[27m[24m[0m[39m[17Ccat report-april.txt[K[0m[39m
+[7mreport-april.txt   [0m  [7mreport-april.txt   [0m  [A[0m[27m[24m[0m[39m[17Ccat report-april.txt[K[0m[39m[9Dfebruary.txt
+[0mreport-april.txt     [1B[7mreport-february.txt[0m  [A[A[0m[27m[24m[0m[39m[17Ccat report-february.txt[K[0m[39m[12Djanuary.txt 
+[1B[0mreport-february.txt  [1B[7mreport-january.txt [0m  [3A[0m[27m[24m[0m[39m[17Ccat report-january.txt[K[0m[39m
+[J[A[39C[1m [0m[0m [?2004l
+[Jreport for january
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004h[7mecho first line[27m
+[7mecho second line[27m[K[A[1C[27me[27mc[27mh[27mo[27m [27mf[27mi[27mr[27ms[27mt[27m [27ml[27mi[27mn[27me[1B[27me[27mc[27mh[27mo[27m [27ms[27me[27mc[27mo[27mn[27md[27m [27ml[27mi[27mn[27me[?2004l
+first line
+second line
+[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004hpprintf "no newline at the end"[?2004l
+no newline at the end[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004hcclear[?2004l
+[H[2J[3J[1m[7m%[27m[1m[0m                                                   [0m[27m[24m[J[1m[32mdemo@box[39m[0m:[34m~/demo[39m% [K[?2004h

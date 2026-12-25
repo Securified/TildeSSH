@@ -1,0 +1,140 @@
+== open
+025  wind from the south, clear, 25 degrees
+026  wind from the east, cloudy, 2 degrees
+027  wind from the west, rainy, 9 degrees
+028  wind from the north, windy, 16 degrees
+029  wind from the south, foggy, 23 degrees, and th
+is line keeps going well past the edge of the scree
+n so that the pager has to wrap it
+030  wind from the east, clear, 0 degrees
+031  wind from the west, cloudy, 7 degrees
+032  wind from the north, rainy, 14 degrees
+033  wind from the south, windy, 21 degrees
+034  wind from the east, foggy, 28 degrees
+035  wind from the west, clear, 5 degrees
+036  wind from the north, cloudy, 12 degrees
+037  wind from the south, rainy, 19 degrees
+038  wind from the east, windy, 26 degrees
+039  wind from the west, foggy, 3 degrees
+040  wind from the north, clear, 10 degrees
+041  wind from the south, cloudy, 17 degrees
+042  wind from the east, rainy, 24 degrees
+043  wind from the west, windy, 1 degrees
+044  wind from the north, foggy, 8 degrees
+045  wind from the south, clear, 15 degrees
+046  wind from the east, cloudy, 22 degrees
+047  wind from the west, rainy, 29 degrees
+048  wind from the north, windy, 6 degrees
+:
+== resized
+025  wind from the south, clear, 25 degrees
+026  wind from the east, cloudy, 2 degrees
+027  wind from the west, rainy, 9 degrees
+028  wind from the north, windy, 16 degrees
+029  wind from the south, foggy, 23 degrees, and th
+is line keeps going well past the edge of the scree
+n so that the pager has to wrap it
+030  wind from the east, clear, 0 degrees
+031  wind from the west, cloudy, 7 degrees
+032  wind from the north, rainy, 14 degrees
+033  wind from the south, windy, 21 degrees
+034  wind from the east, foggy, 28 degrees
+:
+== page-down
+035  wind from the west, clear, 5 degrees
+036  wind from the north, cloudy, 12 degrees
+037  wind from the south, rainy, 19 degrees
+038  wind from the east, windy, 26 degrees
+039  wind from the west, foggy, 3 degrees
+040  wind from the north, clear, 10 degrees
+041  wind from the south, cloudy, 17 degrees
+042  wind from the east, rainy, 24 degrees
+043  wind from the west, windy, 1 degrees
+044  wind from the north, foggy, 8 degrees
+045  wind from the south, clear, 15 degrees
+046  wind from the east, cloudy, 22 degrees
+:
+== resized-again
+035  wind from the west, clear, 5 degrees
+036  wind from the north, cloudy, 12 degrees
+037  wind from the south, rainy, 19 degrees
+038  wind from the east, windy, 26 degrees
+039  wind from the west, foggy, 3 degrees
+040  wind from the north, clear, 10 degrees
+041  wind from the south, cloudy, 17 degrees
+042  wind from the east, rainy, 24 degrees
+043  wind from the west, windy, 1 degrees
+044  wind from the north, foggy, 8 degrees
+045  wind from the south, clear, 15 degrees
+046  wind from the east, cloudy, 22 degrees
+047  wind from the west, rainy, 29 degrees
+048  wind from the north, windy, 6 degrees
+049  wind from the south, foggy, 13 degrees, and th
+is line keeps going well past the edge of the scree
+n so that the pager has to wrap it
+050  wind from the east, clear, 20 degrees
+051  wind from the west, cloudy, 27 degrees
+052  wind from the north, rainy, 4 degrees
+053  wind from the south, windy, 11 degrees
+054  wind from the east, foggy, 18 degrees
+055  wind from the west, clear, 25 degrees
+056  wind from the north, cloudy, 2 degrees
+057  wind from the south, rainy, 9 degrees
+058  wind from the east, windy, 16 degrees
+:
+== page-up
+011  wind from the west, cloudy, 17 degrees
+012  wind from the north, rainy, 24 degrees
+013  wind from the south, windy, 1 degrees
+014  wind from the east, foggy, 8 degrees
+015  wind from the west, clear, 15 degrees
+016  wind from the north, cloudy, 22 degrees
+017  wind from the south, rainy, 29 degrees
+018  wind from the east, windy, 6 degrees
+019  wind from the west, foggy, 13 degrees
+020  wind from the north, clear, 20 degrees
+021  wind from the south, cloudy, 27 degrees
+022  wind from the east, rainy, 4 degrees
+023  wind from the west, windy, 11 degrees
+024  wind from the north, foggy, 18 degrees
+025  wind from the south, clear, 25 degrees
+026  wind from the east, cloudy, 2 degrees
+027  wind from the west, rainy, 9 degrees
+028  wind from the north, windy, 16 degrees
+029  wind from the south, foggy, 23 degrees, and th
+is line keeps going well past the edge of the scree
+n so that the pager has to wrap it
+030  wind from the east, clear, 0 degrees
+031  wind from the west, cloudy, 7 degrees
+032  wind from the north, rainy, 14 degrees
+033  wind from the south, windy, 21 degrees
+034  wind from the east, foggy, 28 degrees
+:
+== quit
+demo@box:~/demo$ echo before
+before
+demo@box:~/demo$ less weather.txt
+demo@box:~/demo$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

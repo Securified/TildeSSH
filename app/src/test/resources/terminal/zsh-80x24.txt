@@ -1,0 +1,300 @@
+== start
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== ls
+demo@box:~/demo% echo hello world
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz   edit.sh            report-february.txt   src
+ box.sh           notes.txt          report-january.txt    start
+ build            picture.png        report-june.txt       tmp
+ colors.sh        progress.sh        report-march.txt     'two words.txt'
+ demo.1           region.sh          report-may.txt        weather.txt
+ docs             report-april.txt   run.sh
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== edit
+demo@box:~/demo% echo hello big world
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== long
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one two three four five six seven eight nine ten eleven tw
+elve thirteen fourteen fifteen sixteen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== long-edit
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteen
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== ctrl-c
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteX
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== menu
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteX
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-
+report-april.txt     report-january.txt   report-march.txt
+report-february.txt  report-june.txt      report-may.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== menu-move
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteX
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report-april.txt     report-january.txt   report-march.txt
+report-february.txt  report-june.txt      report-may.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== paste
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteX
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report for january
+demo@box:~/demo% echo first line
+echo second line
+
+
+
+
+
+
+
+
+
+
+
+
+
+== pasted
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteX
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report for january
+demo@box:~/demo% echo first line
+echo second line
+first line
+second line
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+== no-newline
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteX
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report for january
+demo@box:~/demo% echo first line
+echo second line
+first line
+second line
+demo@box:~/demo% printf "no newline at the end"
+no newline at the end%
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+== clear
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

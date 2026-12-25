@@ -1,0 +1,62 @@
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ echo before
+[?2004lbefore
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ vim -i NONE src/main.c
+[?2004l[?1006;1000h[?1002h[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;24r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[24;1H"src/main.c" 43L, 863B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[34m/* A tiny program used as sample text. */[m
+[35m#include [m[31m<stdio.h>[m[2;19H[K[3;1H[35m#include [m[31m<string.h>[m[3;20H[K[5;1H[35m#define LIMIT [m[31m40[m
+[35m#define NAME [m[31m"sample"[m
+
+[32mstatic[m [32mint[m add([32mint[m a, [32mint[m b)
+{
+    [38;5;130mreturn[m a + b;
+}
+
+[34m/* Prints one row of numbers. */[m
+[32mstatic[m [32mvoid[m row([32mint[m from, [32mint[m to)
+{
+    [38;5;130mfor[m ([32mint[m i = from; i < to; i++) {[17;9Hprintf([31m"[m[35m%4d[m[31m"[m, add(i, [31m1[m));
+    }
+    printf([31m"[m[35m\n[m[31m"[m);
+}
+
+[32mint[m main([32mint[m argc, [32mchar[m **argv)
+{[24;63H1,1[11CTop[1;1H[?25h[?4m[?12$p[?25l[24;53H2[1;1H[?25h[?25l[24;54H0[1;1H[?25h[?25l[24;55HG[1;1H[24;53H   [18;1H[1;23r[1;1H[2M[1;24r[13;1H[106m{[18;1H}[m[22;5H[32mint[m total = [31m0[m;
+    [32mconst[m [32mchar[m *name = argc > [31m1[m ? argv[[31m1[m] : NAME;[24;1H[K[24;63H20,1[10C10%[18;1H[?25h[27m[23m[29m[m[H[2J[?25l[1;1H[34m/* A tiny program used as sample text. */[m
+[35m#include [m[31m<stdio.h>[m
+[35m#include [m[31m<string.h>[m
+
+[35m#define LIMIT [m[31m40[m
+[35m#define NAME [m[31m"sample"[m
+
+[32mstatic[m [32mint[m add([32mint[m a, [32mint[m b)
+{
+    [38;5;130mreturn[m a + b;
+}
+
+[34m/* Prints one row of numbers. */[m
+[32mstatic[m [32mvoid[m row([32mint[m from, [32mint[m to)
+[106m{[m
+    [38;5;130mfor[m ([32mint[m i = from; i < to; i++) {[17;9Hprintf([31m"[m[35m%4d[m[31m"[m, add(i, [31m1[m));
+    }
+    printf([31m"[m[35m\n[m[31m"[m);
+[106m}[m
+
+[32mint[m main([32mint[m argc, [32mchar[m **argv)
+{
+    [32mint[m total = [31m0[m;
+    [32mconst[m [32mchar[m *name = argc > [31m1[m ? argv[[31m1[m] : NAME;[27;34H20,1[10CTop[20;1H[?25h[?25l[27;24H^D[20;1H[27;24H  [20;9H[1;26r[1;1H[13M[1;27r[2;1H{[7;1H}[14;5H[38;5;130mif[m (strlen(name) > LIMIT) {[15;9Hfprintf([31mstderr[m, [31m"that name is too long, plee[16;1Hase use a shorter one than this[m[35m\n[m[31m"[m);[17;9H[38;5;130mreturn[m [31m1[m;
+    }
+    [38;5;130mfor[m ([32mint[m i = [31m0[m; i < [31m10[m; i++) {[20;9Hrow(i * [31m10[m, i * [31m10[m + [31m10[m);[21;9Htotal += i;   [34m// [m[30m[103mTODO[m[34m: explain[m
+    }
+    [38;5;130mwhile[m (total > [31m0[m) {[24;9Htotal -= [31m5[m;[25;9H[38;5;130mif[m (total == [31m20[m) {[26;13H[38;5;130mbreak[m;[27;34H[K[27;34H32,9[10C72%[20;9H[?25h[?25l[27;24Hi[20;9H[27;24H [20;9H[27;1H[1m-- INSERT --[m[27;34H[K[27;34H32,9[10C72%[20;9H[?25h[?25lhrow(i * [31m10[m, i * [31m10[m + [31m10[m);[27;37H10[20;10H[?25h[?25lerow(i * [31m10[m, i * [31m10[m + [31m10[m);[27;38H1[20;11H[?25h[?25llrow(i * [31m10[m, i * [31m10[m + [31m10[m);[27;38H2[20;12H[?25h[?25llrow(i * [31m10[m, i * [31m10[m + [31m10[m);[27;38H3[20;13H[?25h[?25lorow(i * [31m10[m, i * [31m10[m + [31m10[m);[27;38H4[20;14H[?25h[?25l row(i * [31m10[m, i * [31m10[m + [31m10[m);[27;38H5[20;15H[?25h[27;1H[K[20;14H[?25l[27;24H^[[20;14H[27;24H  [20;15H[27;34H32,14[9C72%[20;14H[?25h[27m[23m[29m[m[H[2J[?25l[1;5H[38;5;130mfor[m ([32mint[m i = from; i < to; i++) {[2;9Hprintf([31m"[m[35m%4d[m[31m"[m, add(i, [31m1[m));
+    }
+    printf([31m"[m[35m\n[m[31m"[m);
+}
+
+[32mint[m main([32mint[m argc, [32mchar[m **argv)
+{
+    [32mint[m total = [31m0[m;
+    [32mconst[m [32mchar[m *name = argc > [31m1[m ? argv[[31m1[m] : NAME;[12;5H[38;5;130mif[m (strlen(name) > LIMIT) {[13;9Hfprintf([31mstderr[m, [31m"that name is too long, please use a shorter one than thh[14;1His[m[35m\n[m[31m"[m);[15;9H[38;5;130mreturn[m [31m1[m;
+    }
+    [38;5;130mfor[m ([32mint[m i = [31m0[m; i < [31m10[m; i++) {[18;9Hhello row(i * [31m10[m, i * [31m10[m + [31m10[m);[19;9Htotal += i;   [34m// [m[30m[103mTODO[m[34m: explain[m
+    }
+    [38;5;130mwhile[m (total > [31m0[m) {[22;9Htotal -= [31m5[m;[23;9H[38;5;130mif[m (total == [31m20[m) {[24;63H32,14[9C71%[18;14H[?25h[?25l[24;53H:[18;14H[24;53H[K[24;1H:[?25hq![?25l[?1006;1000l[?1002l[?2004l[>4;m[23;2t[23;1t[24;1H[K[24;1H[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ 

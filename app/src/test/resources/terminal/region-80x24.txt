@@ -1,0 +1,125 @@
+== scroll
+row 01 of the page
+row 02 of the page
+row 03 of the page
+row 04 of the page
+new C
+row 07 of the page
+row 08 of the page
+row 09 of the page
+row 10 of the page
+row 11 of the page
+row 12 of the page
+row 13 of the page
+row 14 of the page
+row 15 of the page
+new A
+row 16 of the page
+row 17 of the page
+row 18 of the page
+row 19 of the page
+row 20 of the page
+row 21 of the page
+row 22 of the page
+row 23 of the page
+last row
+== insert-delete
+row 01 of the page
+row 02 of the page
+row 03 of the page
+row 04 of the page
+new C
+row 07 of the page
+row 08 of the page
+inserted
+
+row 09 of the page
+row 10 of the page
+row 14 of the page
+
+
+
+row 16 of the page
+row 17 of the page
+row 18 of the page
+row 19 of the page
+row 20 of the page
+row 21 of the page
+row 22 of the page
+row 23 of the page
+last row
+== pan
+row 01 of the page
+row 02 of the page
+row 03 of the page
+row 04 of the page
+
+
+row 08 of the page
+inserted
+
+row 09 of the page
+row 10 of the page
+row 14 of the page
+
+
+
+row 16 of the page
+row 17 of the page
+row 18 of the page
+row 19 of the page
+row 20 of the page
+row 21 of the page
+row 22 of the page
+row 23 of the page
+last row
+== origin
+home01 of the page
+row 02 of the page
+row 03 of the page
+row 04 of the page
+origin top
+
+row origin 3,5page
+inserted
+
+row 09 of the page
+row 10 of the page
+row 14 of the page
+
+
+origin end
+row 16 of the page
+row 17 of the page
+row 18 of the page
+row 19 of the page
+row 20 of the page
+row 21 of the page
+row 22 of the page
+row 23 of the page
+last row
+== full
+row 04 of the page
+origin top
+
+row origin 3,5page
+inserted
+
+row 09 of the page
+row 10 of the page
+row 14 of the page
+
+
+origin end
+row 16 of the page
+row 17 of the page
+row 18 of the page
+row 19 of the page
+row 20 of the page
+row 21 of the page
+row 22 of the page
+row 23 of the page
+last row
+
+
+

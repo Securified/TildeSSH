@@ -1,0 +1,84 @@
+== open
+top - 10:01:22 up  2:38,  0 user,  load average: 0.
+Tasks:  18 total,   1 running,  17 sleeping,   0 st
+%Cpu(s):  0.0 us,  0.1 sy,  0.0 ni, 99.7 id,  0.1 w
+MiB Mem :  12288.0 total,  10782.3 free,   1313.6 u
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 u
+
+    PID USER      PR  NI    VIRT    RES    SHR S
+ 122370 tester    20   0    2588   2000   1504 S
+    863 root      20   0    6640   4936   4020 S
+      1 root      20   0    6640   4772   3844 S
+    866 tester    20   0    6064   5716   3132 S
+    865 tester    20   0    6888   4248   3084 S
+    887 tester    20   0    6884   4192   3028 S
+    888 tester    20   0    6068   5772   3180 S
+    892 root      20   0    6640   4916   3992 S
+    885 root      20   0    6640   4964   4040 S
+    894 tester    20   0    6884   4008   2844 S
+ 107318 tester    20   0    2328   1764   1516 S
+    895 tester    20   0    6096   5744   3148 S
+ 107349 tester    20   0    2352   1804   1512 S
+ 122374 tester    20   0    2612   1892   1232 S
+ 122375 tester    20   0    2648   2340   1700 S
+ 122377 tester    20   0    7228   2344   1788 S
+ 122444 tester    20   0    3652   2940   1028 R
+ 122458 tester    20   0    6964   2468   1924 S
+
+
+== color
+top - 10:01:24 up  2:38,  0 user,  load average: 0.
+Tasks:  18 total,   2 running,  16 sleeping,   0 st
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 w
+MiB Mem :  12288.0 total,  10783.4 free,   1312.6 u
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 u
+
+    PID USER      PR  NI    VIRT    RES    SHR S
+      1 root      20   0    6640   4772   3844 S
+    863 root      20   0    6640   4936   4020 S
+    865 tester    20   0    6888   4248   3084 S
+    866 tester    20   0    6064   5716   3132 S
+    885 root      20   0    6640   4964   4040 S
+    887 tester    20   0    6884   4192   3028 S
+    888 tester    20   0    6068   5772   3180 S
+    892 root      20   0    6640   4916   3992 S
+    894 tester    20   0    6884   4008   2844 S
+    895 tester    20   0    6096   5744   3148 S
+ 107318 tester    20   0    2328   1764   1516 S
+ 107349 tester    20   0    2352   1804   1512 S
+ 122370 tester    20   0    2588   2000   1504 S
+ 122374 tester    20   0    2612   1892   1232 S
+ 122375 tester    20   0    2648   2340   1700 S
+ 122377 tester    20   0    7228   2344   1788 S
+ 122444 tester    20   0    3652   2940   1028 R
+ 122473 tester    20   0    1832     12      0 R
+
+
+== quit
+Tasks:  18 total,   2 running,  16 sleeping,   0 st
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 w
+MiB Mem :  12288.0 total,  10783.4 free,   1312.6 u
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 u
+
+    PID USER      PR  NI    VIRT    RES    SHR S
+      1 root      20   0    6640   4772   3844 S
+    863 root      20   0    6640   4936   4020 S
+    865 tester    20   0    6888   4248   3084 S
+    866 tester    20   0    6064   5716   3132 S
+    885 root      20   0    6640   4964   4040 S
+    887 tester    20   0    6884   4192   3028 S
+    888 tester    20   0    6068   5772   3180 S
+    892 root      20   0    6640   4916   3992 S
+    894 tester    20   0    6884   4008   2844 S
+    895 tester    20   0    6096   5744   3148 S
+ 107318 tester    20   0    2328   1764   1516 S
+ 107349 tester    20   0    2352   1804   1512 S
+ 122370 tester    20   0    2588   2000   1504 S
+ 122374 tester    20   0    2612   1892   1232 S
+ 122375 tester    20   0    2648   2340   1700 S
+ 122377 tester    20   0    7228   2344   1788 S
+ 122444 tester    20   0    3652   2940   1028 R
+ 122473 tester    20   0    1832     12      0 R
+
+
+demo@box:~/demo$

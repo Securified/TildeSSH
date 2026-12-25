@@ -1,0 +1,280 @@
+== open
+[34m/* A tiny program used as sample text. */[39m          
+[35m#include [31m<stdio.h>[39m       
+[35m#include [31m<string.h>[39m      
+
+[35m#define LIMIT [31m40[39m         
+[35m#define NAME [31m"sample"[39m    
+
+[32mstatic[39m [32mint[39m add([32mint[39m a, [32mint[39m b)                       
+{
+    [38;5;130mreturn[39m a + b;        
+}
+
+[34m/* Prints one row of numbers. */[39m                   
+[32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)                  
+{
+    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {              
+        printf([31m"[35m%4d[31m"[39m, add(i, [31m1[39m));                  
+    }
+    printf([31m"[35m\n[31m"[39m);        
+}
+
+[32mint[39m main([32mint[39m argc, [32mchar[39m **argv)                    
+{
+    [32mint[39m total = [31m0[39m;       
+    [32mconst[39m [32mchar[39m *name = argc > [31m1[39m ? argv[[31m1[39m] : NAME;  
+
+"src/main.c" 43L, 863B           1,1           Top
+== insert
+[34m/* A tiny program used as sample text. */[39m          
+[35m#include [31m<stdio.h>[39m       
+[35m#include [31m<string.h>[39m      
+
+[35m#define LIMIT [31m40[39m         
+[35m#define NAME [31m"sample"[39m    
+
+[32mint[39m extra([32mvoid[39m);         
+[32mstatic[39m [32mint[39m add([32mint[39m a, [32mint[39m b)                       
+{
+    [38;5;130mreturn[39m a + b;        
+}
+
+[34m/* Prints one row of numbers. */[39m                   
+[32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)                  
+{
+    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {              
+        printf([31m"[35m%4d[31m"[39m, add(i, [31m1[39m));                  
+    }
+    printf([31m"[35m\n[31m"[39m);        
+}
+
+[32mint[39m main([32mint[39m argc, [32mchar[39m **argv)                    
+{
+    [32mint[39m total = [31m0[39m;       
+    [32mconst[39m [32mchar[39m *name = argc > [31m1[39m ? argv[[31m1[39m] : NAME;  
+[1m-- INSERT --[0m                     8,17          Top 
+== delete
+[34m/* A tiny program used as sample text. */[39m          
+[35m#include [31m<stdio.h>[39m       
+[35m#include [31m<string.h>[39m      
+
+[35m#define LIMIT [31m40[39m         
+[35m#define NAME [31m"sample"[39m    
+
+[32mint[39m extra([32mvoid[39m);         
+}
+
+[34m/* Prints one row of numbers. */[39m                   
+[32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)                  
+{
+    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {              
+        printf([31m"[35m%4d[31m"[39m, add(i, [31m1[39m));                  
+    }
+    printf([31m"[35m\n[31m"[39m);        
+}
+
+[32mint[39m main([32mint[39m argc, [32mchar[39m **argv)                    
+{
+    [32mint[39m total = [31m0[39m;       
+    [32mconst[39m [32mchar[39m *name = argc > [31m1[39m ? argv[[31m1[39m] : NAME;  
+
+    [38;5;130mif[39m (strlen(name) > LIMIT) {                    
+[94m@@@                                                
+                                 9,1           Top
+== split
+[38;5;130m  4 [39m                                               
+[38;5;130m  5 [35m#define LIMIT [31m40[39m     
+[38;5;130m  6 [35m#define NAME [31m"sample"
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                     
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{       
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[1;7msrc/main.c [+]                   9,5            10%
+[38;5;130m  4 [39m        
+[38;5;130m  5 [35m#define LIMIT [31m40[39m                               
+[38;5;130m  6 [35m#define NAME [31m"sample"[39m                          
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                                               
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{                                              
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[7msrc/main.c [+]                   9,5            10%
+:split
+== scroll-down
+[38;5;130m  4 [39m                                               
+[38;5;130m  5 [35m#define LIMIT [31m40[39m     
+[38;5;130m  6 [35m#define NAME [31m"sample"
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                     
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{       
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[7msrc/main.c [+]                   9,5            10%
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                                               
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{                                              
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[38;5;130m 16 [39m        printf([31m"[35m%4d[31m"[39m, add(i, [31m1[39m));              
+[38;5;130m 17 [39m    }   
+[38;5;130m 18 [39m    printf([31m"[35m\n[31m"[39m);    
+[38;5;130m 19 [39m}       
+[38;5;130m 20 [39m        
+[38;5;130m 21 [32mint[39m main([32mint[39m argc, [32mchar[39m **argv)                
+[1;7msrc/main.c [+]                   15,5           30%
+
+== scroll-up
+[38;5;130m  4 [39m                                               
+[38;5;130m  5 [35m#define LIMIT [31m40[39m     
+[38;5;130m  6 [35m#define NAME [31m"sample"
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                     
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{       
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[7msrc/main.c [+]                   9,5            10%
+[38;5;130m  6 [35m#define NAME [31m"sample"
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m        
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{                                              
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[38;5;130m 16 [39m        printf([31m"[35m%4d[31m"[39m, add(i, [31m1[39m));              
+[38;5;130m 17 [39m    }   
+[1;7msrc/main.c [+]                   12,1           16%
+
+== visual
+[38;5;130m  4 [39m                                               
+[38;5;130m  5 [35m#define LIMIT [31m40[39m     
+[38;5;130m  6 [35m#define NAME [31m"sample"
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                     
+[38;5;130m 12 [30m[48;5;248m/* Prints one row of numbers. */ [39m[49m              
+[38;5;130m 13 [30m[48;5;248mstatic void row(int from, int to) [39m[49m             
+[38;5;130m 14 [30m[48;5;248m{ [39m[49m      
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[7msrc/main.c [+]                   9,5            10%
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m        
+[38;5;130m 12 [30m[48;5;248m/* Prints one row of numbers. */ [39m[49m              
+[38;5;130m 13 [30m[48;5;248mstatic void row(int from, int to) [39m[49m             
+[38;5;130m 14 [39m[106m{[30m[48;5;248m [39m[49m                                             
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[38;5;130m 16 [39m        printf([31m"[35m%4d[31m"[39m, add(i, [31m1[39m));              
+[38;5;130m 17 [39m    }   
+[38;5;130m 18 [39m    printf([31m"[35m\n[31m"[39m);    
+[38;5;130m 19 [39m[106m}[49m       
+[1;7msrc/main.c [+]                   14,1           23%
+[1m-- VISUAL LINE --[0m                       3          
+== vsplit
+[38;5;130m  4 [39m                                               
+[38;5;130m  5 [35m#define LIMIT [31m40[39m     
+[38;5;130m  6 [35m#define NAME [31m"sample"
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                     
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{       
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[7msrc/main.c [+]                   9,5            10%
+[38;5;130m 34 [39m    [38;5;130mwhile[39m (total > [31m0[39m)[7m|[0m[38;5;130m 10 [39m}                    
+[38;5;130m    [39m {                   [7m|[0m[38;5;130m 11 [39m                     
+[38;5;130m 35 [39m        total -= [31m5[39m;  [7m|[0m[38;5;130m 12 [34m/* Prints one row of 
+[38;5;130m 36 [39m        [38;5;130mif[39m (total == [7m|[0m[38;5;130m    [34mnumbers. */[39m          
+[38;5;130m    [31m20[39m) {                [7m|[0m[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m f
+[38;5;130m 37 [39m            [38;5;130mbreak[39m;   [7m|[0m[38;5;130m    [39mrom, [32mint[39m to)         
+[38;5;130m 38 [39m        }            [7m|[0m[38;5;130m 14 [39m{                    
+[38;5;130m 39 [39m    }                [7m|[0m[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from
+[38;5;130m 40 [39m    printf([31m"[35m%s[31m: [35m%d\n[31m"[7m[39m|[0m[38;5;130m    [39m; i < to; i++) {     
+[38;5;130m    [39m, name, total);      [7m|[0m[38;5;130m 16 [39m        printf([31m"[35m%4d[31m"[39m,
+[38;5;130m 41 [39m    [38;5;130mreturn[39m [31m0[39m;        [7m|[0m[38;5;130m    [39m add(i, [31m1[39m));         
+[38;5;130m 42 [39m}                    [7m|[0m[38;5;130m 17 [39m    }                
+[1;7m</main.c [+] 42,1     Bot [0;7m</main.c [+] 14,1     26%
+:vsplit
+== search
+[38;5;130m  4 [39m                                               
+[38;5;130m  5 [35m#define LIMIT [31m40[39m     
+[38;5;130m  6 [35m#define NAME [31m"sample"
+[38;5;130m  7 [39m        
+[38;5;130m  8 [32mint[39m extra([32mvoid[39m);     
+[38;5;130m  9 [39m    [38;5;130mreturn[39m a + b;    
+[38;5;130m 10 [39m}       
+[38;5;130m 11 [39m                     
+[38;5;130m 12 [34m/* Prints one row of numbers. */[39m               
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m from, [32mint[39m to)              
+[38;5;130m 14 [39m{       
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from; i < to; i++) {          
+[7msrc/main.c [+]                   9,5            10%
+[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m f[7m|[0m[38;5;130m 10 [39m}                    
+[38;5;130m    [39mrom, [32mint[39m to)         [7m|[0m[38;5;130m 11 [39m                     
+[38;5;130m 14 [39m{                    [7m|[0m[38;5;130m 12 [34m/* Prints one row of 
+[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from[7m|[0m[38;5;130m    [34mnumbers. */[39m          
+[38;5;130m    [39m; i < to; i++) {     [7m|[0m[38;5;130m 13 [32mstatic[39m [32mvoid[39m row([32mint[39m f
+[38;5;130m 16 [39m        printf([31m"[35m%4d[31m"[39m,[7m|[0m[38;5;130m    [39mrom, [32mint[39m to)         
+[38;5;130m    [39m add(i, [31m1[39m));         [7m|[0m[38;5;130m 14 [39m{                    
+[38;5;130m 17 [39m    }                [7m|[0m[38;5;130m 15 [39m    [38;5;130mfor[39m ([32mint[39m i = from
+[38;5;130m 18 [39m    printf([31m"[35m\n[31m"[39m);    [7m|[0m[38;5;130m    [39m; i < to; i++) {     
+[38;5;130m 19 [39m}                    [7m|[0m[38;5;130m 16 [39m        printf([31m"[35m%4d[31m"[39m,
+[38;5;130m 20 [39m                     [7m|[0m[38;5;130m    [39m add(i, [31m1[39m));         
+[94m@@@                      [7m[39m|[0m[38;5;130m 17 [39m    }                
+[1;7m</main.c [+] 16,9     35% [0;7m</main.c [+] 14,1     26%
+[31msearch hit BOTTOM, continuing at TOP[39m               
+== quit
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ echo before                       
+before
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ vim -i NONE src/main.c            
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,379 @@
+# Recordings of real programs, and the screens tmux 3.4 shows for them.
+#
+# NAME.raw   the exact bytes a program wrote to a terminal of the given size, TERM=xterm-256color
+# NAME.txt   the expected screens as plain text, trailing blanks removed
+# NAME.ansi  the same screens with styles, from "tmux capture-pane -e"
+# Both screen files hold, for each screen, a line "== LABEL" and then one line per row.
+# In .ansi every row starts from the default style, and cells after its last character are default blanks.
+#
+# recording NAME COLUMNSxROWS
+#   screen  OFFSET LABEL ROWS X,Y FLAGS [region=TOP,BOTTOM]
+#   history OFFSET LABEL ROWS X,Y FLAGS   the scrollback and then the screen, ROWS lines in all
+#   resize  OFFSET COLUMNSxROWS           change the size here, then go on
+#   differs LABEL ROW,COLUMN...           cells to skip, or to expect blank in the default style; see below
+# OFFSET is how many bytes of NAME.raw come before the event. Rows and columns count from 0.
+# FLAGS: v cursor visible, a alternate screen, k application cursor keys, b bracketed paste, - none.
+# A cursor waiting to wrap is given as the last column. The region is left out when it is the whole screen.
+#
+# Where tmux, or how it prints a screen, is not xterm:
+# - Erasing to the end of the line right after a character in the last column: xterm erases that
+#   character, tmux keeps it. Only top does this here; "differs" lists the cells.
+# - Colors 0-15 set by number stay "38;5;N" in .ansi, apart from 30-37 and 90-97; they look the same.
+# - Line drawing letters are shown as the characters they stand for (tmux prints the letters).
+# - Hidden text is in .txt too. A combining accent follows its letter and takes no cell.
+# - Inserting or deleting lines puts the cursor in the first column, tmux keeps its column. The cursor in
+#   the "region" recordings after that is xterm's.
+# - tmux re-wraps lines when the width changes. The recordings that change it have only short lines on the
+#   normal screen, so nothing wraps.
+# - Double-width characters are not used. tmux 3.4 ignores CSI I (tab forward), so that is not used either.
+# Every screen before a resize was also compared, cell by cell, with libvterm (the terminal inside Vim 9.1).
+#
+# The users, host and files are made up. The host name, clock times, uptimes, memory, swap and processor count
+# were replaced after recording, at the same length, so that no offset moved. The empty row under the meters
+# of htop comes from that. Process numbers and sizes are those of the test system.
+
+recording ash-80x24 80x24
+screen 53 start 24 17,1 v
+screen 453 ls 24 17,10 v
+screen 629 edit 24 18,0 v
+screen 792 long 24 38,3 v
+screen 2286 long-edit 24 37,2 v
+screen 2569 ctrl-c 24 17,8 v
+screen 2686 menu 24 30,10 v
+screen 2796 clear 24 17,0 v
+
+recording bash-51x27 51x27
+screen 47 start 27 17,0 vb
+screen 739 ls 27 17,15 vb
+screen 826 edit 27 18,15 vb
+screen 1002 long 27 16,19 vb
+screen 2926 long-edit 27 37,17 vb
+screen 3285 ctrl-c 27 17,24 vb
+screen 3464 menu 27 28,26 vb
+screen 3475 completed 27 38,26 vb
+screen 3603 paste 27 16,26 vb
+screen 3763 pasted 27 17,26 vb
+screen 3924 search 27 30,26 vb
+screen 4110 no-newline 27 38,26 vb
+screen 4242 clear 27 17,0 vb
+screen 4263 exit 27 0,2 v
+
+recording bash-80x24 80x24
+screen 47 start 24 17,0 vb
+screen 740 ls 24 17,9 vb
+screen 915 edit 24 18,0 vb
+screen 1091 long 24 38,3 vb
+screen 2746 long-edit 24 37,2 vb
+screen 3169 ctrl-c 24 17,7 vb
+screen 3352 menu 24 28,10 vb
+screen 3363 completed 24 38,10 vb
+screen 3491 paste 24 16,13 vb
+screen 3651 pasted 24 17,16 vb
+screen 3812 search 24 30,16 vb
+screen 3998 no-newline 24 38,18 vb
+screen 4130 clear 24 17,0 vb
+screen 4151 exit 24 0,2 v
+
+recording bash-resize-51x27 51x27
+screen 339 before 27 17,26 vb
+resize 339 51x13
+screen 383 shorter 13 17,12 vb
+history 383 shorter-history 44 17,12 vb
+screen 458 typed 13 17,12 vb
+resize 458 51x27
+screen 502 taller 27 17,26 vb
+history 502 taller-history 46 17,26 vb
+resize 647 51x13
+screen 691 top-shorter 13 17,2 vb
+resize 691 51x27
+screen 735 top-taller 27 17,2 vb
+
+recording bash-resize-80x24 80x24
+screen 339 before 24 17,23 vb
+resize 339 80x12
+screen 383 shorter 12 17,11 vb
+history 383 shorter-history 44 17,11 vb
+screen 458 typed 12 17,11 vb
+resize 458 80x24
+screen 502 taller 24 17,23 vb
+history 502 taller-history 46 17,23 vb
+resize 647 80x12
+screen 691 top-shorter 12 17,2 vb
+resize 691 80x24
+screen 735 top-taller 24 17,2 vb
+
+recording box-80x24 80x24
+screen 811 drawn 24 17,20 vb
+
+recording colors-80x24 80x24
+screen 1669 16 24 17,15 vb
+screen 6662 256 24 17,23 vb
+screen 10486 24bit 24 17,8 vb
+
+recording edit-51x27 51x27
+screen 288 line 27 12,13 v
+screen 415 moves 27 17,14 v
+screen 1335 erase 27 9,23 v
+screen 1619 wrap 27 0,0 v
+
+recording edit-80x24 80x24
+screen 288 line 24 12,13 v
+screen 415 moves 24 17,14 v
+screen 1236 erase 24 9,20 v
+screen 1607 wrap 24 0,0 v
+
+recording fish-51x27 51x27
+screen 300 start 27 17,2 vb
+screen 3355 ls 27 17,17 vb
+screen 5364 edit 27 18,0 vb
+screen 6384 long 27 16,4 vb
+screen 8545 long-edit 27 37,2 vb
+screen 10578 ctrl-c 27 17,8 vb
+screen 11874 menu 27 28,8 vb
+screen 12960 menu-move 27 40,8 vb
+screen 13619 paste 27 33,11 vb
+screen 14018 pasted 27 17,14 vb
+screen 14937 suggestion 27 25,14 vb
+screen 18677 no-newline 27 17,18 vb
+screen 18956 ctrl-l 27 17,0 vb
+screen 19858 clear 27 17,0 vb
+
+recording fish-80x24 80x24
+screen 300 start 24 17,2 vb
+screen 3414 ls 24 17,11 vb
+screen 5461 edit 24 18,0 vb
+screen 6589 long 24 38,3 vb
+screen 8737 long-edit 24 37,2 vb
+screen 10796 ctrl-c 24 17,6 vb
+screen 12081 menu 24 28,6 vb
+screen 13346 menu-move 24 40,6 vb
+screen 14034 paste 24 33,9 vb
+screen 14462 pasted 24 17,12 vb
+screen 15584 suggestion 24 25,12 vb
+screen 19509 no-newline 24 17,16 vb
+screen 19788 ctrl-l 24 17,0 vb
+screen 20693 clear 24 17,0 vb
+
+recording git-51x27 51x27
+screen 1018 log 27 1,26 vk
+screen 3001 log-back 27 1,26 vk
+screen 3059 log-quit 27 17,26 vb
+screen 3612 stat 27 17,26 vb
+screen 4627 diff 27 1,26 vk
+screen 5113 diff-page 27 5,26 vk
+screen 5171 diff-quit 27 17,26 vb
+
+recording git-80x24 80x24
+screen 957 log 24 1,23 vk
+screen 2676 log-back 24 1,23 vk
+screen 2734 log-quit 24 17,23 vb
+screen 3285 stat 24 17,23 vb
+screen 4163 diff 24 1,23 vk
+screen 4786 diff-page 24 5,23 vk
+screen 4844 diff-quit 24 17,23 vb
+
+recording htop-51x27 51x27
+screen 4522 open 27 50,26 ak
+screen 5560 moved 27 50,26 ak
+screen 6742 tree 27 50,26 ak
+screen 8853 sort 27 15,25 ak
+screen 12175 quit 27 17,3 vb
+
+recording htop-80x24 80x24
+screen 5730 open 24 79,23 ak
+screen 7056 moved 24 79,23 ak
+screen 9199 tree 24 79,23 ak
+screen 11918 sort 24 15,22 ak
+screen 15355 quit 24 17,3 vb
+
+recording less-51x27 51x27
+screen 1369 open 27 11,26 vak
+screen 2538 page-down 27 1,26 vak
+screen 5022 page-up 27 1,26 vak
+screen 5761 line-up 27 1,26 vak
+screen 5796 prompt 27 6,26 vak
+screen 8985 search 27 1,26 vak
+screen 10236 end 27 5,26 vak
+screen 14307 quit 27 17,3 vb
+
+recording less-80x24 80x24
+screen 1278 open 24 11,23 vak
+screen 2356 page-down 24 1,23 vak
+screen 4638 page-up 24 1,23 vak
+screen 5371 line-up 24 1,23 vak
+screen 5406 prompt 24 6,23 vak
+screen 8486 search 24 1,23 vak
+screen 9642 end 24 5,23 vak
+screen 13335 half 24 1,23 vak
+screen 13410 quit 24 17,3 vb
+
+recording less-resize-51x27 51x27
+screen 2538 open 27 1,26 vak
+resize 2538 51x13
+screen 3092 resized 13 1,12 vak
+screen 3633 page-down 13 1,12 vak
+resize 3633 51x27
+screen 4809 resized-again 27 1,26 vak
+screen 6116 page-up 27 1,26 vak
+screen 6191 quit 27 17,3 vb
+
+recording less-resize-80x24 80x24
+screen 2356 open 24 1,23 vak
+resize 2356 51x27
+screen 3532 resized 27 1,26 vak
+screen 4719 page-down 27 1,26 vak
+resize 4719 80x24
+screen 5804 resized-again 24 1,23 vak
+screen 7007 page-up 24 1,23 vak
+screen 7082 quit 24 17,3 vb
+
+recording ls-color-80x24 80x24
+screen 1762 long 24 17,23 vb
+screen 2390 columns 24 17,23 vb
+
+recording man-51x27 51x27
+screen 908 open 27 19,26 vak
+screen 1381 page-down 27 5,26 vak
+screen 2256 moved 27 1,26 vak
+screen 4487 search 27 1,26 vak
+screen 4562 quit 27 17,3 vb
+
+recording man-80x24 80x24
+screen 958 open 24 19,23 vak
+screen 1526 page-down 24 5,23 vak
+screen 2432 moved 24 1,23 vak
+screen 4644 search 24 1,23 vak
+screen 4719 quit 24 17,3 vb
+
+recording nano-51x27 51x27
+screen 981 open 27 0,1 vakb
+screen 2347 typed 27 9,2 vakb
+screen 2759 moved 27 42,7 vakb
+screen 3455 search 27 28,8 akb
+screen 6737 sideways 27 12,14 vakb
+screen 6915 save-prompt 27 22,24 vakb
+screen 7029 quit 27 17,3 vb
+
+recording nano-80x24 80x24
+screen 1134 open 24 0,1 vakb
+screen 2500 typed 24 9,2 vakb
+screen 2912 moved 24 42,7 vakb
+screen 3868 search 24 28,8 akb
+screen 7134 sideways 24 26,14 vakb
+screen 7340 save-prompt 24 22,21 vakb
+screen 7454 quit 24 17,3 vb
+
+recording progress-80x24 80x24
+screen 2928 running 24 0,22 v region=0,22
+history 2928 running-history 32 0,22 v region=0,22
+screen 2949 finished 24 0,23 v
+
+recording region-51x27 51x27
+screen 603 scroll 27 5,4 v region=4,14
+screen 633 insert-delete 27 0,11 v region=4,14
+screen 662 pan 27 0,11 v region=4,14
+screen 725 origin 27 4,0 v region=4,14
+screen 742 full 27 0,26 v
+
+recording region-80x24 80x24
+screen 540 scroll 24 5,4 v region=4,14
+screen 570 insert-delete 24 0,11 v region=4,14
+screen 599 pan 24 0,11 v region=4,14
+screen 662 origin 24 4,0 v region=4,14
+screen 679 full 24 0,23 v
+
+recording scrollback-80x24 80x24
+screen 344 printed 24 17,23 vb
+history 344 all 62 17,23 vb
+history 418 cleared 24 17,0 vb
+
+recording top-51x27 51x27
+screen 3598 open 27 0,25 k
+differs open 0,50 1,50 2,50 3,50 4,50
+screen 8936 color 27 0,25 k
+differs color 0,50 1,50 2,50 3,50 4,50
+screen 9014 quit 27 17,26 vb
+differs quit 0,50 1,50 2,50 3,50
+
+recording top-80x24 80x24
+screen 4801 open 24 79,23 k
+differs open 6,79
+screen 12525 color 24 79,23 k
+differs color 6,79
+screen 12603 quit 24 17,23 vb
+differs quit 5,79
+
+recording vim-51x27 51x27
+screen 1249 open 27 0,0 vakb
+screen 2091 insert 27 16,7 vakb
+screen 2843 delete 27 0,8 vakb
+screen 5816 split 27 8,5 vakb
+screen 6443 scroll-down 27 8,18 vakb
+screen 7541 scroll-up 27 4,19 vakb
+screen 8321 visual 27 4,19 vakb
+screen 10785 vsplit 27 4,24 vakb
+screen 12844 search 27 12,18 vakb
+screen 13963 quit 27 17,3 vb
+
+recording vim-80x24 80x24
+screen 1130 open 24 0,0 vakb
+screen 1972 insert 24 16,7 vakb
+screen 2673 delete 24 0,8 vakb
+screen 5361 split 24 8,5 vakb
+screen 6066 scroll-down 24 4,16 vakb
+screen 6960 scroll-up 24 4,16 vakb
+screen 7557 visual 24 4,17 vakb
+screen 9926 vsplit 24 4,21 vakb
+screen 18314 search 24 12,17 vakb
+screen 19350 quit 24 17,3 vb
+
+recording vim-resize-51x27 51x27
+screen 1392 open 27 0,19 vakb
+resize 1392 51x13
+screen 1905 resized 13 0,6 vakb
+screen 2593 edited 13 5,6 vakb
+resize 2593 51x27
+screen 3633 resized-again 27 5,14 vakb
+screen 3854 quit 27 17,3 vb
+
+recording vim-resize-80x24 80x24
+screen 1435 open 24 0,17 vakb
+resize 1435 51x27
+screen 2296 resized 27 0,19 vakb
+screen 3667 edited 27 13,19 vakb
+resize 3667 80x24
+screen 4639 resized-again 24 13,17 vakb
+screen 4861 quit 24 17,3 vb
+
+recording watch-80x24 80x24
+screen 752 open 24 79,23 va
+screen 866 later 24 79,23 va
+screen 945 quit 24 17,3 vb
+
+recording zsh-51x27 51x27
+screen 149 start 27 17,0 vb
+screen 1049 ls 27 17,15 vb
+screen 1127 edit 27 18,15 vb
+screen 1421 long 27 16,19 vb
+screen 2619 long-edit 27 37,17 vb
+screen 3086 ctrl-c 27 17,24 vb
+screen 3296 menu 27 28,23 vb
+screen 3948 menu-move 27 39,23 vb
+screen 4216 paste 27 16,26 vb
+screen 4599 pasted 27 17,26 vb
+screen 4812 no-newline 27 17,26 vb
+screen 4990 clear 27 17,0 vb
+
+recording zsh-80x24 80x24
+screen 178 start 24 17,0 vb
+screen 1137 ls 24 17,9 vb
+screen 1438 edit 24 18,0 vb
+screen 1754 long 24 38,3 vb
+screen 2909 long-edit 24 37,2 vb
+screen 3434 ctrl-c 24 17,7 vb
+screen 3649 menu 24 28,7 vb
+screen 4302 menu-move 24 39,7 vb
+screen 4599 paste 24 16,10 vb
+screen 5011 pasted 24 17,13 vb
+screen 5253 no-newline 24 17,15 vb
+screen 5460 clear 24 17,0 vb

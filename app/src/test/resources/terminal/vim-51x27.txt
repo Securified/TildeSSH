@@ -1,0 +1,280 @@
+== open
+/* A tiny program used as sample text. */
+#include <stdio.h>
+#include <string.h>
+
+#define LIMIT 40
+#define NAME "sample"
+
+static int add(int a, int b)
+{
+    return a + b;
+}
+
+/* Prints one row of numbers. */
+static void row(int from, int to)
+{
+    for (int i = from; i < to; i++) {
+        printf("%4d", add(i, 1));
+    }
+    printf("\n");
+}
+
+int main(int argc, char **argv)
+{
+    int total = 0;
+    const char *name = argc > 1 ? argv[1] : NAME;
+
+"src/main.c" 43L, 863B           1,1           Top
+== insert
+/* A tiny program used as sample text. */
+#include <stdio.h>
+#include <string.h>
+
+#define LIMIT 40
+#define NAME "sample"
+
+int extra(void);
+static int add(int a, int b)
+{
+    return a + b;
+}
+
+/* Prints one row of numbers. */
+static void row(int from, int to)
+{
+    for (int i = from; i < to; i++) {
+        printf("%4d", add(i, 1));
+    }
+    printf("\n");
+}
+
+int main(int argc, char **argv)
+{
+    int total = 0;
+    const char *name = argc > 1 ? argv[1] : NAME;
+-- INSERT --                     8,17          Top
+== delete
+/* A tiny program used as sample text. */
+#include <stdio.h>
+#include <string.h>
+
+#define LIMIT 40
+#define NAME "sample"
+
+int extra(void);
+}
+
+/* Prints one row of numbers. */
+static void row(int from, int to)
+{
+    for (int i = from; i < to; i++) {
+        printf("%4d", add(i, 1));
+    }
+    printf("\n");
+}
+
+int main(int argc, char **argv)
+{
+    int total = 0;
+    const char *name = argc > 1 ? argv[1] : NAME;
+
+    if (strlen(name) > LIMIT) {
+@@@
+                                 9,1           Top
+== split
+  4
+  5 #define LIMIT 40
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+src/main.c [+]                   9,5            10%
+  4
+  5 #define LIMIT 40
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+src/main.c [+]                   9,5            10%
+:split
+== scroll-down
+  4
+  5 #define LIMIT 40
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+src/main.c [+]                   9,5            10%
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+ 16         printf("%4d", add(i, 1));
+ 17     }
+ 18     printf("\n");
+ 19 }
+ 20
+ 21 int main(int argc, char **argv)
+src/main.c [+]                   15,5           30%
+
+== scroll-up
+  4
+  5 #define LIMIT 40
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+src/main.c [+]                   9,5            10%
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+ 16         printf("%4d", add(i, 1));
+ 17     }
+src/main.c [+]                   12,1           16%
+
+== visual
+  4
+  5 #define LIMIT 40
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+src/main.c [+]                   9,5            10%
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+ 16         printf("%4d", add(i, 1));
+ 17     }
+ 18     printf("\n");
+ 19 }
+src/main.c [+]                   14,1           23%
+-- VISUAL LINE --                       3
+== vsplit
+  4
+  5 #define LIMIT 40
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+src/main.c [+]                   9,5            10%
+ 34     while (total > 0)| 10 }
+     {                   | 11
+ 35         total -= 5;  | 12 /* Prints one row of
+ 36         if (total == |    numbers. */
+    20) {                | 13 static void row(int f
+ 37             break;   |    rom, int to)
+ 38         }            | 14 {
+ 39     }                | 15     for (int i = from
+ 40     printf("%s: %d\n"|    ; i < to; i++) {
+    , name, total);      | 16         printf("%4d",
+ 41     return 0;        |     add(i, 1));
+ 42 }                    | 17     }
+</main.c [+] 42,1     Bot </main.c [+] 14,1     26%
+:vsplit
+== search
+  4
+  5 #define LIMIT 40
+  6 #define NAME "sample"
+  7
+  8 int extra(void);
+  9     return a + b;
+ 10 }
+ 11
+ 12 /* Prints one row of numbers. */
+ 13 static void row(int from, int to)
+ 14 {
+ 15     for (int i = from; i < to; i++) {
+src/main.c [+]                   9,5            10%
+ 13 static void row(int f| 10 }
+    rom, int to)         | 11
+ 14 {                    | 12 /* Prints one row of
+ 15     for (int i = from|    numbers. */
+    ; i < to; i++) {     | 13 static void row(int f
+ 16         printf("%4d",|    rom, int to)
+     add(i, 1));         | 14 {
+ 17     }                | 15     for (int i = from
+ 18     printf("\n");    |    ; i < to; i++) {
+ 19 }                    | 16         printf("%4d",
+ 20                      |     add(i, 1));
+@@@                      | 17     }
+</main.c [+] 16,9     35% </main.c [+] 14,1     26%
+search hit BOTTOM, continuing at TOP
+== quit
+demo@box:~/demo$ echo before
+before
+demo@box:~/demo$ vim -i NONE src/main.c
+demo@box:~/demo$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

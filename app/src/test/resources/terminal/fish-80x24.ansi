@@ -1,0 +1,350 @@
+== start
+Welcome to fish, the friendly interactive shell
+Type [32mhelp[39m for instructions on how to use fish                                   
+[1m[32mdemo@box[0m [34m~/demo[39m>                                                           [90mready
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== ls
+Welcome to fish, the friendly interactive shell
+Type [32mhelp[39m for instructions on how to use fish                                   
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello world[39m                                          [90mready
+hello world
+[1m[32mdemo@box[0m [34m~/demo[39m> ls                                                        [90mready
+ archive.tar.gz   [1m[32medit.sh[0m*           report-february.txt   [1m[34msrc[0m/                 
+ [1m[32mbox.sh[0m*          notes.txt          report-january.txt    [1m[36mstart[0m@               
+ [1m[34mbuild[0m/           picture.png        report-june.txt       [30m[42mtmp[39m[49m/                 
+ [1m[32mcolors.sh[0m*       [1m[32mprogress.sh[0m*       report-march.txt     'two words.txt'       
+ demo.1           [1m[32mregion.sh[0m*         report-may.txt        weather.txt          
+ [1m[34mdocs[0m/            report-april.txt   [1m[32mrun.sh[0m*                                    
+[1m[32mdemo@box[0m [34m~/demo[39m>                                                           [90mready
+
+
+
+
+
+
+
+
+
+
+
+
+== edit
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== long
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone two three four five six seven eight nine ten eleven tw
+[36melve thirteen fourteen fifteen sixteen[39m  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== long-edit
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half [4mtwo[0m[36m three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteen[39m                               
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== ctrl-c
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half two three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteX[39m                                
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+[1m[32mdemo@box[0m [34m~/demo[39m>                                                           [90mready
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== menu
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half two three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteX[39m                                
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+[1m[32mdemo@box[0m [34m~/demo[39m> cat [4m[36mreport-[0m[90mjanuary.txt[39m                                    [90mready
+[1;4mreport-[0mapril.txt     [1;4mreport-[0mjanuary.txt  [1;4mreport-[0mmarch.txt                       
+[1;4mreport-[0mfebruary.txt  [1;4mreport-[0mjune.txt     [1;4mreport-[0mmay.txt                         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== menu-move
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half two three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteX[39m                                
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+[1m[32mdemo@box[0m [34m~/demo[39m> cat [4m[36mreport-january.txt[0m[36m [39m                                   [90mready
+[1;4mreport-[0mapril.txt     [1;4;7mreport-[0;7mjanuary.txt[0m  [1;4mreport-[0mmarch.txt                       
+[1;4mreport-[0mfebruary.txt  [1;4mreport-[0mjune.txt     [1;4mreport-[0mmay.txt                         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== paste
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half two three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteX[39m                                
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+[1m[32mdemo@box[0m [34m~/demo[39m> cat [4m[36mreport-january.txt[0m[36m [39m                                   [90mready
+report for january
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mfirst line[39m                                           [90mready
+                 echo [36msecond line[39m       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== pasted
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half two three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteX[39m                                
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+[1m[32mdemo@box[0m [34m~/demo[39m> cat [4m[36mreport-january.txt[0m[36m [39m                                   [90mready
+report for january
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mfirst line[39m                                           [90mready
+                 echo [36msecond line[39m       
+first line
+second line
+[1m[32mdemo@box[0m [34m~/demo[39m>                                                           [90mready
+
+
+
+
+
+
+
+
+
+
+
+== suggestion
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half two three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteX[39m                                
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+[1m[32mdemo@box[0m [34m~/demo[39m> cat [4m[36mreport-january.txt[0m[36m [39m                                   [90mready
+report for january
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mfirst line[39m                                           [90mready
+                 echo [36msecond line[39m       
+first line
+second line
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhel[90mlo big world[39m                                      [90mready
+
+
+
+
+
+
+
+
+
+
+
+== no-newline
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mone and a half two three four five six seven eight nine te
+[36mn eleven twelve thirteen fourteen fifteen sixteX[39m                                
+one and a half two three four five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+[1m[32mdemo@box[0m [34m~/demo[39m> cat [4m[36mreport-january.txt[0m[36m [39m                                   [90mready
+report for january
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mfirst line[39m                                           [90mready
+                 echo [36msecond line[39m       
+first line
+second line
+[1m[32mdemo@box[0m [34m~/demo[39m> echo [36mhello big world[39m                                      [90mready
+hello big world
+[1m[32mdemo@box[0m [34m~/demo[39m> printf [33m"no newline at the end"[39m                            [90mready
+no newline at the end[2m¶[0m
+[1m[32mdemo@box[0m [34m~/demo[39m>                                                           [90mready
+
+
+
+
+
+
+
+== ctrl-l
+[1m[32mdemo@box[0m [34m~/demo[39m>                                                           [90mready
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== clear
+[1m[32mdemo@box[0m [34m~/demo[39m>                                                           [90mready
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

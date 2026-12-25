@@ -1,0 +1,75 @@
+== open
+Every 1.0s: date -u +%T; cat notes.txt    example-host: Thu Jan  8 09:59:24 2026
+
+09:59:2[7m4[0m
+note 1: water the plants on day 3
+note 2: water the plants on day 6
+note 3: water the plants on day 9
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 6: water the plants on day 18
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+
+== later
+Every 1.0s: date -u +%T; cat notes.txt    example-host: Thu Jan  8 09:59:27 2026
+
+09:59:2[7m7[0m
+note 1: water the plants on day 3
+note 2: water the plants on day 6
+note 3: water the plants on day 9
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 6: water the plants on day 18
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+
+== quit
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ echo before            
+before
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ watch -d -n 1 "date -u +%T; cat notes.txt"                     
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

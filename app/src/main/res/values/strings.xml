@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Tilde SSH</string>
+    <string name="repository_url" translatable="false">https://github.com/Securified/TildeSSH</string>
+
+    <!-- Common actions -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_create">Create</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_import">Import</string>
+    <string name="action_new_session">New session</string>
+    <string name="action_next">Next</string>
+    <string name="action_ok">OK</string>
+    <!-- Screen-reader name of a card's more button and long-press. %1$s = the item. -->
+    <string name="action_options">Options for %1$s</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_save">Save</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Above a saved list (hosts, SSH keys, snippets) whose file could not be fully read -->
+    <string name="list_load_damaged">The file with this list was damaged, so some of it may be missing. A copy of the file was kept in the app\'s storage.</string>
+    <string name="list_load_unreadable">This list can\'t be read right now. Changes you make will be lost when Tilde SSH closes. Restart the phone and try again.</string>
+
+    <!-- Session status -->
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_failed">Connection failed</string>
+
+    <!-- Connection errors -->
+    <string name="error_auth">Authentication failed. Check the username, password or key.</string>
+    <string name="error_host_key">Host key not trusted. Connection cancelled.</string>
+    <string name="error_weak_host_key">The server\'s RSA host key is shorter than 2048 bits, so Tilde SSH can\'t trust it.</string>
+    <string name="error_host_key_too_big">The server\'s host key is too big to be a real one, so Tilde SSH can\'t trust it.</string>
+    <string name="error_unknown_host">Host not found. Check the address.</string>
+    <string name="error_timeout">Connection timed out. Check the address, port and network.</string>
+    <string name="error_refused">Connection refused. Is SSH running on that port?</string>
+    <string name="error_no_network">No network route to the host.</string>
+    <string name="error_connection_lost">Connection lost</string>
+    <string name="error_algorithms">The server only offers algorithms Tilde SSH refuses as insecure: %1$s</string>
+    <!-- %1$s is text the server sent -->
+    <string name="error_disconnected">The server closed the connection and said: %1$s</string>
+    <string name="error_other">Connection failed: %1$s</string>
+    <string name="error_required">Required</string>
+    <string name="error_hostname">Host name or IP address only</string>
+    <string name="error_port">1–65535</string>
+
+    <!-- Home -->
+    <string name="home_search">Search hosts</string>
+    <string name="home_search_hint">Name, address or group</string>
+    <string name="home_search_clear">Clear search</string>
+    <string name="home_search_empty">No hosts match “%1$s”</string>
+    <string name="home_sort">Sort hosts</string>
+    <string name="home_sort_name">Name</string>
+    <string name="home_sort_last_used">Last used</string>
+    <string name="home_new_host">New host</string>
+    <string name="home_ungrouped">Ungrouped</string>
+    <string name="home_expand_group">Expand %1$s</string>
+    <string name="home_collapse_group">Collapse %1$s</string>
+    <string name="home_group_expanded">Expanded</string>
+    <string name="home_group_collapsed">Collapsed</string>
+    <string name="home_host_deleted">Deleted %1$s</string>
+    <string name="home_empty_title">No saved hosts yet</string>
+    <string name="home_empty_body">Tap New host to add a server. Saved hosts show up here for one-tap access.</string>
+    <!-- Host card state for screen readers. -->
+    <plurals name="sessions_connected">
+        <item quantity="one">%1$d session connected</item>
+        <item quantity="other">%1$d sessions connected</item>
+    </plurals>
+    <!-- Ongoing notification, which also includes sessions still connecting. -->
+    <plurals name="sessions_active">
+        <item quantity="one">%1$d active session</item>
+        <item quantity="other">%1$d active sessions</item>
+    </plurals>
+    <!-- Undo snackbar after deleting a host with session tabs; they close when the snackbar goes without Undo. %1$s = host, %2$d = tabs. -->
+    <plurals name="home_host_deleted_sessions">
+        <item quantity="one">Deleted %1$s and its %2$d session</item>
+        <item quantity="other">Deleted %1$s and its %2$d sessions</item>
+    </plurals>
+    <!-- Screen-reader text of a collapsed group header with live connections inside. %1$s = group, %2$d = connections. -->
+    <plurals name="home_group_connected">
+        <item quantity="one">%1$s, %2$d connected</item>
+        <item quantity="other">%1$s, %2$d connected</item>
+    </plurals>
+    <!-- Screen-reader text of a collapsed group header with a connection still being set up. %1$s = group. -->
+    <string name="home_group_connecting">%1$s, connecting</string>
+    <!-- Host menu item that closes the host's connecting and connected session tabs. %1$d = tabs. -->
+    <plurals name="home_close_sessions">
+        <item quantity="one">Close session</item>
+        <item quantity="other">Close %1$d sessions</item>
+    </plurals>
+
+    <!-- Host editor -->
+    <string name="editor_new_title">New host</string>
+    <string name="editor_edit_title">Edit host</string>
+    <string name="editor_section_server">Server</string>
+    <string name="editor_section_login">Login</string>
+    <string name="field_name">Name (optional)</string>
+    <string name="field_name_hint">e.g. Home server</string>
+    <string name="field_host">Host or IP</string>
+    <string name="field_username">Username</string>
+    <string name="field_port">Port</string>
+    <string name="field_group">Group (optional)</string>
+    <string name="field_group_hint">e.g. Production</string>
+    <string name="field_password">Password</string>
+    <string name="field_password_optional">Password (optional)</string>
+    <string name="field_password_saved">Saved. Leave blank to keep it.</string>
+    <string name="field_password_help">Used to log in if there\'s no key or the key is refused. Also what the terminal\'s password key pastes, e.g. for sudo. Leave both empty to be asked when connecting.</string>
+    <string name="field_remember_password">Remember password</string>
+    <string name="field_key">SSH key (optional)</string>
+    <string name="editor_key_none">None</string>
+    <string name="editor_no_keys">You have no SSH keys yet.</string>
+    <string name="editor_keys_unreadable">Your SSH keys couldn\'t be read. If this host has one, it is kept.</string>
+    <string name="editor_key_unreadable">This host\'s key couldn\'t be read. It is kept unless you choose something else.</string>
+    <string name="editor_manage_keys">Manage SSH keys</string>
+    <string name="editor_remove_password">Remove saved password</string>
+    <string name="editor_password_removed">The saved password will be removed when you save.</string>
+
+    <!-- Host key verification -->
+    <string name="hostkey_new_title">Verify host</string>
+    <string name="hostkey_new_body">First connection to %1$s. Check that this fingerprint matches the server before trusting it.</string>
+    <string name="hostkey_changed_title">Host key changed!</string>
+    <string name="hostkey_changed_body">The key for %1$s is different from the one you trusted before. This can mean someone is intercepting the connection. Only continue if you know the server was reinstalled or its key was replaced.</string>
+    <string name="hostkey_offered">Server key</string>
+    <string name="hostkey_previous">Previously trusted</string>
+    <string name="hostkey_trust">Trust</string>
+    <string name="hostkey_trust_anyway">Trust new key</string>
+    <string name="auth_from_server">From the server</string>
+
+    <!-- Terminal -->
+    <string name="terminal_snippets_hint">Tap to run at once. The menu can type it without pressing Enter.</string>
+    <string name="terminal_snippet_type">Type without pressing Enter</string>
+    <string name="terminal_reconnect">Reconnect</string>
+    <string name="terminal_session_ended">Session ended</string>
+    <string name="terminal_new_session_to_host">New session to this host</string>
+    <string name="terminal_quantum_safe">Quantum-safe</string>
+    <string name="terminal_not_quantum_safe">Not quantum-safe</string>
+    <string name="terminal_back_to_hosts">Back to hosts</string>
+    <string name="terminal_show_keyboard">Show keyboard</string>
+    <string name="terminal_hide_keyboard">Hide keyboard</string>
+    <string name="terminal_output_description">Terminal for %1$s. Tap to type.</string>
+    <string name="terminal_copy_screen">Copy screen</string>
+    <string name="terminal_copy_all">Copy all output</string>
+    <string name="terminal_copy_too_long">Too much text to copy at once. Select less of it.</string>
+    <string name="terminal_idle_disconnected">[disconnected after %1$d h without activity]</string>
+    <string name="terminal_connection_closed">[connection closed]</string>
+    <string name="terminal_connection_lost">[connection lost]</string>
+    <!-- Divider line between an ended connection's output and the new one's. -->
+    <string name="terminal_reconnect_divider">──────── reconnecting ────────</string>
+    <!-- Title of the question before pasting text with line breaks; its lines are shown below. -->
+    <plurals name="terminal_paste_title">
+        <item quantity="one">Paste %1$d line?</item>
+        <item quantity="other">Paste %1$d lines?</item>
+    </plurals>
+    <string name="terminal_paste_body">The server may run each line as a command as soon as it arrives.</string>
+    <!-- Stands for a long run of spaces in the text to paste, which would otherwise look empty. -->
+    <plurals name="terminal_paste_spaces">
+        <item quantity="one">[%1$d space]</item>
+        <item quantity="other">[%1$d spaces]</item>
+    </plurals>
+    <string name="terminal_paste_cut">This is only the beginning. The rest is too long to show.</string>
+    <string name="key_password">Paste the password saved for %1$s</string>
+    <string name="terminal_password_unavailable">Couldn\'t read the saved password</string>
+    <string name="terminal_password_unreadable">The saved password can\'t be read any more. Enter it again in the host\'s settings.</string>
+    <string name="terminal_no_password">No password saved for this host. Add one in the host\'s settings.</string>
+    <string name="terminal_password_host_changed">The host\'s address or user has changed since this session started, so its saved password isn\'t for this server.</string>
+    <string name="key_arrow_pad">Arrow pad. Drag in a direction to send arrow keys.</string>
+    <!-- Key names as printed on a keyboard: keep them short. -->
+    <string name="key_label_escape">Esc</string>
+    <string name="key_label_tab">Tab</string>
+    <string name="key_label_ctrl">Ctrl</string>
+    <string name="key_label_alt">Alt</string>
+    <string name="key_escape">Escape</string>
+    <string name="key_tab">Tab, complete</string>
+    <string name="key_ctrl">Control. Tap for the next key, tap again to lock.</string>
+    <string name="key_alt">Alt. Tap for the next key, tap again to lock.</string>
+    <string name="key_state_off">Off</string>
+    <string name="key_state_once">Next key</string>
+    <string name="key_state_locked">Locked</string>
+    <string name="key_up">Up arrow</string>
+    <string name="key_down">Down arrow</string>
+    <string name="key_left">Left arrow</string>
+    <string name="key_right">Right arrow</string>
+
+    <!-- Snippets -->
+    <string name="snippets_title">Snippets</string>
+    <string name="snippets_new">New snippet</string>
+    <string name="snippets_edit">Edit snippet</string>
+    <string name="snippets_command">Command</string>
+    <string name="snippets_empty_title">No snippets yet</string>
+    <string name="snippets_empty_body">Save commands you run often, then send them with one tap from a session.</string>
+    <string name="snippets_manage">Manage snippets</string>
+    <string name="snippets_deleted">Deleted %1$s</string>
+
+    <!-- SSH keys -->
+    <string name="keys_title">SSH keys</string>
+    <string name="keys_add">Add key</string>
+    <string name="keys_generate">Generate new key</string>
+    <string name="keys_name">Name</string>
+    <string name="keys_type_ecdsa" translatable="false">ECDSA P-384</string>
+    <string name="keys_type_ed25519" translatable="false">Ed25519</string>
+    <string name="keys_type_rsa" translatable="false">RSA 4096</string>
+    <string name="keys_generated_default">Tilde SSH key</string>
+    <string name="keys_import_file">Import from file</string>
+    <string name="keys_paste">Paste private key</string>
+    <string name="keys_paste_hint" translatable="false">-----BEGIN OPENSSH PRIVATE KEY-----</string>
+    <string name="keys_import_title">Import key</string>
+    <string name="keys_imported_default">Imported key</string>
+    <string name="keys_pasted_default">Pasted key</string>
+    <string name="keys_passphrase">Key passphrase</string>
+    <string name="keys_passphrase_note">The key is stored decrypted inside Tilde SSH\'s hardware-backed vault.</string>
+    <string name="keys_empty_title">No SSH keys yet</string>
+    <string name="keys_empty_body">Generate one, then add its public key to your server\'s ~/.ssh/authorized_keys, or import a key you already use.</string>
+    <string name="keys_saved">Key saved. Add its public key to your server\'s ~/.ssh/authorized_keys.</string>
+    <string name="keys_wrong_passphrase">Wrong passphrase</string>
+    <string name="keys_unsupported">Not a supported private key, or a damaged one. Use OpenSSH, PEM or PuTTY format (RSA, ECDSA or Ed25519).</string>
+    <string name="keys_costly_passphrase">This key\'s passphrase protection needs more time or memory than Tilde SSH allows. Save the key again with fewer rounds, for example ssh-keygen -p -a 100, or PuTTYgen\'s default settings.</string>
+    <string name="keys_failed">Couldn\'t save the key</string>
+    <string name="keys_delete_failed">Couldn\'t delete the key. Restart the app if its storage couldn\'t be read, then try again.</string>
+    <string name="keys_storage_lost">Couldn\'t save the key: secure storage on this phone stopped working. Reset it in Settings > Security.</string>
+    <string name="keys_private_missing">The private key is gone. Import it again, or delete this key and generate a new one.</string>
+    <string name="keys_copied">Public key copied</string>
+    <string name="keys_copy">Copy public key</string>
+    <string name="keys_share">Share public key</string>
+    <string name="keys_rename_title">Rename key</string>
+    <string name="keys_rename_note">Changes only the name shown in Tilde SSH, not the comment in the public key.</string>
+    <string name="keys_tap_to_copy">Tap to copy public key</string>
+    <string name="keys_delete_title">Delete %1$s?</string>
+    <string name="keys_delete_body">Hosts using this key will need another key or a password. This can\'t be undone.</string>
+
+    <!-- Known hosts -->
+    <string name="known_hosts_title">Known hosts</string>
+    <string name="known_hosts_explainer">Servers whose identity you have trusted. Remove an entry if a server was legitimately rebuilt and you want to verify its new key from scratch.</string>
+    <string name="known_hosts_empty_title">No trusted hosts yet</string>
+    <string name="known_hosts_empty_body">A server shows up here once you trust its key, the first time you connect.</string>
+    <string name="known_hosts_load_error">Your trusted hosts can\'t be read right now. Until they can, no server can be verified, so connecting fails. Restart the phone and try again.</string>
+    <string name="known_hosts_copy">Copy fingerprint</string>
+    <string name="known_hosts_copied">Fingerprint copied</string>
+    <string name="known_hosts_remove_title">Remove %1$s?</string>
+    <string name="known_hosts_remove_body">You\'ll be asked to verify this server\'s key the next time you connect.</string>
+
+    <!-- Lock -->
+    <string name="lock_title">Tilde SSH is locked</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_prompt_title">Unlock Tilde SSH</string>
+    <string name="lock_biometric_none_enrolled">No fingerprint is set up on this phone, so your screen lock is used.</string>
+    <string name="lock_biometric_unavailable">Fingerprint isn\'t available right now, so your screen lock is used. If this keeps happening, check that fingerprint unlock is allowed for apps in system settings.</string>
+    <string name="lock_turned_off_title">App lock turned off</string>
+    <string name="lock_turned_off_body">This phone no longer has a screen lock, so nothing could unlock Tilde SSH. To use App lock again, set a screen lock, then turn App lock on in Settings.</string>
+
+    <!-- Messages -->
+    <string name="message_key_missing">This host\'s SSH key was deleted. Edit the host to choose another.</string>
+    <string name="message_keys_unreadable">Your SSH keys couldn\'t be read, so this host\'s key can\'t be used now.</string>
+    <!-- %1$s = name of the SSH key. -->
+    <string name="message_key_locked">Couldn\'t unlock the SSH key “%1$s” this time. Try connecting again.</string>
+    <string name="message_key_unreadable">The SSH key “%1$s” can\'t be unlocked any more. Import it again, or replace it, in Settings > SSH keys.</string>
+    <string name="message_key_storage_lost">The SSH key “%1$s” can\'t be unlocked any more. Reset secure storage here or in Settings > Security, then import the key again.</string>
+    <string name="message_password_locked">Couldn\'t unlock the saved password this time. Enter it, or try connecting again.</string>
+    <string name="message_password_unreadable">The saved password can\'t be read any more. Please enter it again.</string>
+    <string name="message_password_storage_lost">The saved password can\'t be unlocked any more. Reset secure storage here or in Settings > Security, then enter it again.</string>
+    <string name="message_connected_not_saved">Connected, but the password couldn\'t be saved</string>
+    <string name="message_connected_storage_lost">Connected, but the password couldn\'t be saved: secure storage stopped working. Reset it here or in Settings > Security.</string>
+    <string name="message_seal_failed">Couldn\'t store the password securely, so nothing was saved. Try again.</string>
+    <string name="message_seal_storage_lost">Nothing was saved: secure storage on this phone stopped working. Reset it, then save again.</string>
+    <string name="message_save_failed">Couldn\'t save your changes</string>
+
+    <!-- Reset of secure storage, offered when its Keystore key can never be used again -->
+    <string name="reset_confirm_title">Reset secure storage?</string>
+    <string name="reset_confirm_body">This phone can no longer unlock the passwords and private keys saved in Tilde SSH. Resetting deletes them so new ones can be saved. Your hosts, public keys and settings stay. This can\'t be undone.</string>
+    <string name="reset_running">Resetting secure storage…</string>
+    <string name="reset_failed_title">Couldn\'t reset secure storage</string>
+    <string name="reset_failed_body">No saved hosts or keys were changed. Try again, or restart the phone first.</string>
+    <string name="reset_cleanup_failed_title">Secure storage reset isn\'t finished</string>
+    <string name="reset_cleanup_failed_body">The new secure-storage key is ready, but some old passwords or private keys couldn\'t be removed. Retry to finish the reset. Those entries may return after restarting the app until cleanup succeeds.</string>
+    <string name="reset_done_title">Secure storage was reset</string>
+    <string name="reset_done_nothing">No passwords or private keys were saved, so there\'s nothing to enter again.</string>
+    <string name="reset_done_hosts">Enter the password again for:</string>
+    <string name="reset_done_keys">Import these SSH keys again, or replace them:</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Open sessions</string>
+    <string name="notification_disconnect_all">Disconnect all</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_reset">Reset secure storage</string>
+    <string name="settings_reset_summary">Saved passwords and private keys can\'t be unlocked on this phone any more, and new ones can\'t be saved. Tap to start over.</string>
+    <string name="settings_reset_cleanup_summary">The new secure-storage key is ready, but old secrets still need to be removed. Tap to finish cleanup.</string>
+    <string name="settings_app_lock">App lock</string>
+    <string name="settings_app_lock_summary">Require fingerprint or screen lock to open Tilde SSH</string>
+    <string name="settings_app_lock_confirm">Confirm to turn on App lock</string>
+    <string name="settings_app_lock_confirm_off">Confirm to turn off App lock</string>
+    <string name="settings_app_lock_confirm_later">Confirm to lock later</string>
+    <string name="settings_app_lock_needs_screen_lock">Set a screen lock on this phone first.</string>
+    <string name="settings_lock_after">Lock after</string>
+    <string name="settings_block_screenshots">Block screenshots</string>
+    <string name="settings_block_screenshots_summary">Hide Tilde SSH from screenshots, screen recording and recent apps</string>
+    <string name="settings_idle">Disconnect idle sessions</string>
+    <string name="settings_idle_off">Never</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_dynamic_color_summary">Use colors from your wallpaper (Material You)</string>
+    <string name="settings_pure_black">Pure black</string>
+    <string name="settings_pure_black_summary">Use a true black background in dark mode. Saves battery on OLED screens.</string>
+    <string name="settings_terminal">Terminal</string>
+    <string name="settings_font_size">Font size</string>
+    <string name="settings_font_size_value">%1$d sp</string>
+    <string name="settings_font_size_preview" translatable="false">user@server:~$ uptime</string>
+    <string name="settings_data">Data</string>
+    <string name="settings_keys_summary">Generate, import and share keys</string>
+    <string name="settings_snippets_summary">Saved commands</string>
+    <string name="settings_known_hosts_summary">Trusted server fingerprints</string>
+    <string name="settings_about">About</string>
+    <string name="settings_source">Source code</string>
+    <string name="settings_source_no_browser">No app on this phone can open web links.</string>
+    <string name="settings_license">License</string>
+    <string name="settings_license_summary">GNU General Public License, version 3 only. Comes with ABSOLUTELY NO WARRANTY.</string>
+    <string name="settings_oss_licenses">Open-source licenses</string>
+
+    <!-- Licenses screen -->
+    <string name="app_copyright" translatable="false">Copyright (C) 2026 Tilde SSH contributors</string>
+    <string name="license_gpl">GNU General Public License, version 3 only</string>
+    <string name="license_no_warranty">This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you are welcome to redistribute it under the terms of the GNU General Public License, version 3 only.</string>
+    <!-- %1$s = a library version, or a list of them. -->
+    <string name="licenses_version">Version %1$s</string>
+    <string name="licenses_show_text">Show license text</string>
+    <string name="licenses_hide_text">Hide license text</string>
+
+    <plurals name="duration_minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%1$d hour</item>
+        <item quantity="other">%1$d hours</item>
+    </plurals>
+</resources>

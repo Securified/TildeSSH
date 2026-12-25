@@ -1,0 +1,336 @@
+== start
+[1m[32mdemo@box[0m:[34m~/demo[39m%         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== ls
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello world                  
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m%         
+
+
+
+
+
+
+
+
+
+
+
+== edit
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello world                  
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+
+
+
+
+
+
+
+
+
+
+
+== long
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello world                  
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one two three four five six s
+even eight nine ten eleven twelve thirteen fourteen
+ fifteen sixteen
+
+
+
+
+
+
+
+== long-edit
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello world                  
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteen
+
+
+
+
+
+
+
+== ctrl-c
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello world                  
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+[1m[32mdemo@box[0m:[34m~/demo[39m% this line is given up             
+[1m[32mdemo@box[0m:[34m~/demo[39m%         
+
+
+== menu
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+[1m[32mdemo@box[0m:[34m~/demo[39m% this line is given up             
+[1m[32mdemo@box[0m:[34m~/demo[39m% cat report-                       
+report-april.txt     report-june.txt
+report-february.txt  report-march.txt
+report-january.txt   report-may.txt
+== menu-move
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+[1m[32mdemo@box[0m:[34m~/demo[39m% this line is given up             
+[1m[32mdemo@box[0m:[34m~/demo[39m% cat report-january.txt            
+report-april.txt     report-june.txt
+report-february.txt  report-march.txt
+[7mreport-january.txt [0m  report-may.txt                
+== paste
+hello world
+[1m[32mdemo@box[0m:[34m~/demo[39m% ls      
+ [1m[31marchive.tar.gz[0m     report-february.txt            
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+[1m[32mdemo@box[0m:[34m~/demo[39m% this line is given up             
+[1m[32mdemo@box[0m:[34m~/demo[39m% cat report-january.txt            
+report for january
+[1m[32mdemo@box[0m:[34m~/demo[39m% [7mecho first line[0m
+[7mecho second line[0m
+== pasted
+ [1m[32mbox.sh[0m             report-january.txt             
+ [1m[34mbuild[0m              report-june.txt                
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+[1m[32mdemo@box[0m:[34m~/demo[39m% this line is given up             
+[1m[32mdemo@box[0m:[34m~/demo[39m% cat report-january.txt            
+report for january
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo first line                   
+echo second line
+first line
+second line
+[1m[32mdemo@box[0m:[34m~/demo[39m%         
+== no-newline
+ [1m[32mcolors.sh[0m          report-march.txt               
+ demo.1             report-may.txt
+ [1m[34mdocs[0m               [1m[32mrun.sh[0m
+ [1m[32medit.sh[0m            [1m[34msrc[0m
+ notes.txt          [1m[36mstart
+ [1m[35mpicture.png[0m        [30m[42mtmp[39m[49m  
+ [1m[32mprogress.sh[0m       'two words.txt'                 
+ [1m[32mregion.sh[0m          weather.txt                    
+ report-april.txt
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo hello big world              
+hello big world
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+[1m[32mdemo@box[0m:[34m~/demo[39m% this line is given up             
+[1m[32mdemo@box[0m:[34m~/demo[39m% cat report-january.txt            
+report for january
+[1m[32mdemo@box[0m:[34m~/demo[39m% echo first line                   
+echo second line
+first line
+second line
+[1m[32mdemo@box[0m:[34m~/demo[39m% printf "no newline at the end"    
+no newline at the end[1;7m%[0m
+[1m[32mdemo@box[0m:[34m~/demo[39m%         
+== clear
+[1m[32mdemo@box[0m:[34m~/demo[39m%         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

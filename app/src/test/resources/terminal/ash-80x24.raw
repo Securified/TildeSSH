@@ -1,0 +1,36 @@
+demo@box:~/demo$ [6ncd ~/demo
+demo@box:~/demo$ [6necho hello world
+hello world
+demo@box:~/demo$ [6nls
+ archive.tar.gz   edit.sh	     report-february.txt   src
+ box.sh		  notes.txt	     report-january.txt    start
+ build		  picture.png	     report-june.txt	   tmp
+ colors.sh	  progress.sh	     report-march.txt	  'two words.txt'
+ demo.1		  region.sh	     report-may.txt	   weather.txt
+ docs		  report-april.txt   run.sh
+demo@box:~/demo$ [6nclear
+[H[2J[3Jdemo@box:~/demo$ [6ndemo@box:~/demo$ clear[Jdemo@box:~/demo$ ls[Jdemo@box:~/demo$ echo hello world[Jbworld[5Diworld[5Dgworld[5D world[5D[15Decho hello big world
+hello big world
+demo@box:~/demo$ [6necho one two three four five six seven eight nine ten eleven tw
+elve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one atwo three four five six seven eight nine ten eleven t
+welve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one antwo three four five six seven eight nine ten eleven 
+twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one andtwo three four five six seven eight nine ten eleven
+ twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and two three four five six seven eight nine ten eleve
+n twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and atwo three four five six seven eight nine ten elev
+en twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and a two three four five six seven eight nine ten ele
+ven twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and a htwo three four five six seven eight nine ten el
+even twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and a hatwo three four five six seven eight nine ten e
+leven twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and a haltwo three four five six seven eight nine ten 
+eleven twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and a halftwo three four five six seven eight nine ten
+ eleven twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteen[1Ademo@box:~/demo$ echo one and a half two three four five six seven eight nine te
+n eleven twelve thirteen fourteen fifteen sixteen[J[JX
+one and a half two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteX
+demo@box:~/demo$ [6nthis line is given up^C
+
+demo@box:~/demo$ [6ncat report-mdemo@box:~/demo$ cat report-ma[J
+report-march.txt  report-may.txt
+demo@box:~/demo$ cat report-ma[Jay
+cat: report-maay: No such file or directory
+demo@box:~/demo$ [6nclear
+[H[2J[3Jdemo@box:~/demo$ [6n

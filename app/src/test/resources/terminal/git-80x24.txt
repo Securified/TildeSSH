@@ -1,0 +1,175 @@
+== log
+commit b1c5daf1d52a0f5a2ee0f023ea8080aec1875a0c (HEAD -> main)
+Author: Demo User <demo@example.com>
+Date:   Thu Jan 8 10:00:00 2026 +0000
+
+    Tidy up
+
+    This is change number 8 of the sample history.
+
+commit 41da70d499df8aa4e462028b341c50fbac05a1b3
+Author: Demo User <demo@example.com>
+Date:   Wed Jan 7 10:00:00 2026 +0000
+
+    Reword the notes
+
+    This is change number 7 of the sample history.
+
+commit 817f6994c34b1761ab53e7f541dfc317b0c89a1d (tag: v1.0)
+Author: Demo User <demo@example.com>
+Date:   Tue Jan 6 10:00:00 2026 +0000
+
+    Add notes
+
+    This is change number 6 of the sample history.
+:
+== log-back
+Date:   Thu Jan 8 10:00:00 2026 +0000
+
+    Tidy up
+
+    This is change number 8 of the sample history.
+
+commit 41da70d499df8aa4e462028b341c50fbac05a1b3
+Author: Demo User <demo@example.com>
+Date:   Wed Jan 7 10:00:00 2026 +0000
+
+    Reword the notes
+
+    This is change number 7 of the sample history.
+
+commit 817f6994c34b1761ab53e7f541dfc317b0c89a1d (tag: v1.0)
+Author: Demo User <demo@example.com>
+Date:   Tue Jan 6 10:00:00 2026 +0000
+
+    Add notes
+
+    This is change number 6 of the sample history.
+
+commit 7b604d63e5f4dc218f8180abbad78a01afd017d0
+:
+== log-quit
+Date:   Thu Jan 8 10:00:00 2026 +0000
+
+    Tidy up
+
+    This is change number 8 of the sample history.
+
+commit 41da70d499df8aa4e462028b341c50fbac05a1b3
+Author: Demo User <demo@example.com>
+Date:   Wed Jan 7 10:00:00 2026 +0000
+
+    Reword the notes
+
+    This is change number 7 of the sample history.
+
+commit 817f6994c34b1761ab53e7f541dfc317b0c89a1d (tag: v1.0)
+Author: Demo User <demo@example.com>
+Date:   Tue Jan 6 10:00:00 2026 +0000
+
+    Add notes
+
+    This is change number 6 of the sample history.
+
+commit 7b604d63e5f4dc218f8180abbad78a01afd017d0
+demo@box:~/repo$
+== stat
+    Reword the notes
+
+    This is change number 7 of the sample history.
+
+commit 817f6994c34b1761ab53e7f541dfc317b0c89a1d (tag: v1.0)
+Author: Demo User <demo@example.com>
+Date:   Tue Jan 6 10:00:00 2026 +0000
+
+    Add notes
+
+    This is change number 6 of the sample history.
+
+commit 7b604d63e5f4dc218f8180abbad78a01afd017d0
+demo@box:~/repo$ git --no-pager log --oneline --graph --decorate --stat -3
+* b1c5daf (HEAD -> main) Tidy up
+|  notes.txt | 1 +
+|  1 file changed, 1 insertion(+)
+* 41da70d Reword the notes
+|  notes.txt | 1 +
+|  1 file changed, 1 insertion(+)
+* 817f699 (tag: v1.0) Add notes
+|  notes.txt | 1 +
+|  1 file changed, 1 insertion(+)
+demo@box:~/repo$
+== diff
+diff --git a/main.c b/main.c
+index cafaac6..9a68f5a 100644
+--- a/main.c
++++ b/main.c
+@@ -2,7 +2,7 @@
+ #include <stdio.h>
+ #include <string.h>
+
+-#define LIMIT 40
++#define LIMIT 60
+ #define NAME "sample"
+
+ static int add(int a, int b)
+@@ -25,12 +25,11 @@ int main(int argc, char **argv)
+     const char *name = argc > 1 ? argv[1] : NAME;
+
+     if (strlen(name) > LIMIT) {
+-        fprintf(stderr, "that name is too long, please use a shorter one than t
+his\n");
++        fprintf(stderr, "the name is far too long, please use a shorter one tha
+n this\n");
+         return 1;
+     }
+:
+== diff-page
+         return 1;
+     }
+     for (int i = 0; i < 10; i++) {
+         row(i * 10, i * 10 + 10);
+-        total += i;   // TODO: explain
+     }
+     while (total > 0) {
+         total -= 5;
+diff --git a/notes.txt b/notes.txt
+index d7716fd..4cb853f 100644
+--- a/notes.txt
++++ b/notes.txt
+@@ -1,8 +1,8 @@
+ change 1
+ change 2
+-change 3
++change 3 (edited)
+ change 4
+-change 5
+ change 6
+ change 7
+ change 8
++a new last line
+(END)
+== diff-quit
+         return 1;
+     }
+     for (int i = 0; i < 10; i++) {
+         row(i * 10, i * 10 + 10);
+-        total += i;   // TODO: explain
+     }
+     while (total > 0) {
+         total -= 5;
+diff --git a/notes.txt b/notes.txt
+index d7716fd..4cb853f 100644
+--- a/notes.txt
++++ b/notes.txt
+@@ -1,8 +1,8 @@
+ change 1
+ change 2
+-change 3
++change 3 (edited)
+ change 4
+-change 5
+ change 6
+ change 7
+ change 8
++a new last line
+demo@box:~/repo$

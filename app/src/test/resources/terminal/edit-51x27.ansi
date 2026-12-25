@@ -1,0 +1,112 @@
+== line
+abcde   fghij
+abcdehij
+ab[44m   [49mfghij  
+abcde
+      ghij
+     x
+[45mcolored                                            
+[45mcolored[49m     
+=---------------------|
+[31m******[39m      
+insert right >ere
+1       2       3
+1   2      <
+           >
+
+
+
+
+
+
+
+
+
+
+
+
+
+== moves
+1       2       3
+
+                             away
+
+
+
+
+
+ ba4`
+ 2    down
+
+ next
+
+
+save [1m[32m again[0m plain        
+
+
+
+
+
+
+
+
+
+
+
+
+== erase
+
+
+
+
+          text on this row
+06 filler text on this row
+07 filler text on this row
+08 filler text on this row
+09 filler text on this row
+10 filler text on this row
+11 filler text on this row
+12 filler text on this row
+13 filler text on this row
+14 filler text on this row
+15 filler text on this row
+16 filler text on this row
+17 filler text on this row
+18 filler text on this row
+19 filler text on this row
+20 filler text on this row
+21 filler text on this row
+22 filler text on this row
+23 filler text on this row
+24 filler[46m                                          
+[46m                                                   
+[46m                                                   
+[46m                                                   
+== wrap
+12345678901234567890123456789012345678901234567890.
+exactly one row above
+123456789012345678901234567890123456789012345678901
+23456 wrapped
+123456789012345678901234567890123456789012345678906
+no wrap above
+                                                  !
+?
+Over
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                  .

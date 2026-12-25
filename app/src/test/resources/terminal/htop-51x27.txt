@@ -1,0 +1,140 @@
+== open
+
+    0[  0.0%]   3[  0.0%]   6[  0.0%]   9[| 1.0%]
+    1[| 1.0%]   4[  0.0%]   7[  0.0%]  10[  0.0%]
+    2[  0.0%]   5[  0.0%]   8[  0.0%]  11[  0.0%]
+
+  Mem[|||||  1.06G/12.0G] Tasks: 18, 0 thr, 0 kth
+  Swp[          0K/2.00G] Load average: 0.18 0.18
+                          Uptime: 02:38:43
+
+  [Main] [I/O]
+    PID△USER       PRI  NI  VIRT   RES   SHR S  CPU
+      1 root        20   0  6640  4772  3844 S   0.
+    863 root        20   0  6640  4936  4020 S   0.
+    865 tester      20   0  6888  4248  3084 S   0.
+    866 tester      20   0  6064  5716  3132 S   0.
+    885 root        20   0  6640  4964  4040 S   0.
+    887 tester      20   0  6884  4192  3028 S   0.
+    888 tester      20   0  6068  5772  3180 S   0.
+    892 root        20   0  6640  4916  3992 S   0.
+    894 tester      20   0  6884  4008  2844 S   0.
+    895 tester      20   0  6096  5744  3148 S   0.
+ 122163 tester      20   0  2608  1880  1224 S   0.
+ 122164 tester      20   0  2648  2392  1748 S   0.
+ 122236 tester      20   0  1764  1576  1092 R   0.
+ 122167 tester      20   0  7228  2272  1716 S   0.
+ 107318 tester      20   0  2328  1764  1516 S   0.
+F1Help  F2Setup F3SearchF4FilterF5List  F6SortByF7N
+== moved
+
+    0[| 0.6%]   3[  0.0%]   6[||1.9%]   9[  0.0%]
+    1[| 0.6%]   4[  0.0%]   7[  0.0%]  10[  0.0%]
+    2[  0.0%]   5[| 0.6%]   8[  0.0%]  11[  0.0%]
+
+  Mem[|||||  1.05G/12.0G] Tasks: 18, 0 thr, 0 kth
+  Swp[          0K/2.00G] Load average: 0.18 0.18
+                          Uptime: 02:38:44
+
+  [Main] [I/O]
+    PID△USER       PRI  NI  VIRT   RES   SHR S  CPU
+      1 root        20   0  6640  4772  3844 S   0.
+    863 root        20   0  6640  4936  4020 S   0.
+    865 tester      20   0  6888  4248  3084 S   0.
+    866 tester      20   0  6064  5716  3132 S   0.
+    885 root        20   0  6640  4964  4040 S   0.
+    887 tester      20   0  6884  4192  3028 S   0.
+    888 tester      20   0  6068  5772  3180 S   0.
+    892 root        20   0  6640  4916  3992 S   0.
+    894 tester      20   0  6884  4008  2844 S   0.
+    895 tester      20   0  6096  5744  3148 S   0.
+ 122163 tester      20   0  2612  1884  1224 S   0.
+ 122164 tester      20   0  2648  2392  1748 S   0.
+ 122236 tester      20   0  1764  1576  1092 R   1.
+ 122167 tester      20   0  7228  2272  1716 S   0.
+ 107318 tester      20   0  2328  1764  1516 S   0.
+F1Help  F2Setup F3SearchF4FilterF5List  F6SortByF7N
+== tree
+
+    0[  0.0%]   3[  0.0%]   6[| 0.5%]   9[  0.0%]
+    1[  0.0%]   4[  0.0%]   7[| 0.5%]  10[  0.0%]
+    2[  0.0%]   5[| 0.5%]   8[  0.0%]  11[  0.0%]
+
+  Mem[|||||  1.05G/12.0G] Tasks: 18, 0 thr, 0 kth
+  Swp[          0K/2.00G] Load average: 0.18 0.18
+                          Uptime: 02:38:46
+
+  [Main] [I/O]
+    PID USER       PRI  NI  VIRT   RES   SHR S  CPU
+ 122159 tester      20   0  2588  1996  1492 S   0.
+      1 root        20   0  6640  4772  3844 S   0.
+    863 root        20   0  6640  4936  4020 S   0.
+    865 tester      20   0  6888  4248  3084 S   0.
+    866 tester      20   0  6064  5716  3132 S   0.
+    885 root        20   0  6640  4964  4040 S   0.
+    887 tester      20   0  6884  4192  3028 S   0.
+    888 tester      20   0  6068  5772  3180 S   0.
+    892 root        20   0  6640  4916  3992 S   0.
+    894 tester      20   0  6884  4008  2844 S   0.
+    895 tester      20   0  6096  5744  3148 S   0.
+ 107318 tester      20   0  2328  1764  1516 S   0.
+ 107349 tester      20   0  2352  1804  1512 S   0.
+ 122163 tester      20   0  2612  1884  1224 S   0.
+ 122164 tester      20   0  2648  2392  1748 S   0.
+F1Help  F2Setup F3SearchF4FilterF5Tree  F6SortByF7N
+== sort
+
+    0[  0.0%]   3[  0.0%]   6[||2.2%]   9[| 1.1%]
+    1[  0.0%]   4[  0.0%]   7[||2.2%]  10[  0.0%]
+    2[  0.0%]   5[| 1.1%]   8[  0.0%]  11[  0.0%]
+
+  Mem[|||||  1.05G/12.0G] Tasks: 18, 0 thr, 0 kth
+  Swp[          0K/2.00G] Load average: 0.16 0.18
+                          Uptime: 02:38:47
+
+  [Main] [I/O]
+Sort by            PID USER       PRI  NI  VIRT   R
+PID             122159 tester      20   0  2588  19
+USER                 1 root        20   0  6640  47
+PRIORITY           863 root        20   0  6640  49
+NICE               865 tester      20   0  6888  42
+M_VIRT             866 tester      20   0  6064  57
+M_RESIDENT         885 root        20   0  6640  49
+M_SHARE            887 tester      20   0  6884  41
+STATE              888 tester      20   0  6068  57
+PERCENT_CPU        892 root        20   0  6640  49
+PERCENT_MEM        894 tester      20   0  6884  40
+TIME               895 tester      20   0  6096  57
+Command         107318 tester      20   0  2328  17
+                107349 tester      20   0  2352  18
+                122163 tester      20   0  2612  18
+                122164 tester      20   0  2648  23
+EnterSort   EscCancel
+== quit
+demo@box:~/demo$ echo before
+before
+demo@box:~/demo$ htop -d 10
+demo@box:~/demo$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

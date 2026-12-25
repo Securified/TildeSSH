@@ -1,0 +1,125 @@
+== open
+DEMO(1)                          Sample manual                         DEMO(1)
+
+[1mNAME[0m
+       demo - a made-up command used as sample text
+
+[1mSYNOPSIS[0m
+       [1mdemo[0m [[1m-a[0m] [[1m-n[0m [4mcount[0m] [4mfile[0m ...    
+
+[1mDESCRIPTION[0m
+       [1mdemo[0m reads each [4mfile[0m and prints a short summary of it.  It does nothing  
+       useful; it exists so that a manual page with bold and underlined words
+       can be shown.
+
+[1mOPTIONS[0m
+       [1m-a[0m     Show all lines, including the empty ones.                         
+
+       [1m-n[0m [4mcount[0m
+              Stop after [4mcount[0m lines.  The default is ten.                      
+
+       [1m-q[0m     Say nothing at all.       
+
+[1mFILES[0m
+       [4mnotes.txt[0m
+[7m/tmp/man.XXXXGLkjej[0m
+== page-down
+[1mFILES[0m
+       [4mnotes.txt[0m
+              A list of notes.
+
+       [4mweather.txt[0m
+              A made-up weather diary with one hundred and fifty lines.
+
+[1mEXAMPLES[0m
+       Show five lines of the diary:
+
+              demo -n 5 weather.txt
+
+       Show everything, quietly:
+
+              demo -a -q notes.txt
+
+[1mEXIT[0m [1mSTATUS[0m
+       Zero when every file could be read, one otherwise.
+
+[1mSEE[0m [1mALSO[0m
+       [1mcat[0m(1), [1mless[0m(1)                  
+
+demo 1.0                          2026-01-01                           DEMO(1)
+[7m(END)[0m
+== moved
+
+[1mNAME[0m
+       demo - a made-up command used as sample text
+
+[1mSYNOPSIS[0m
+       [1mdemo[0m [[1m-a[0m] [[1m-n[0m [4mcount[0m] [4mfile[0m ...    
+
+[1mDESCRIPTION[0m
+       [1mdemo[0m reads each [4mfile[0m and prints a short summary of it.  It does nothing  
+       useful; it exists so that a manual page with bold and underlined words
+       can be shown.
+
+[1mOPTIONS[0m
+       [1m-a[0m     Show all lines, including the empty ones.                         
+
+       [1m-n[0m [4mcount[0m
+              Stop after [4mcount[0m lines.  The default is ten.                      
+
+       [1m-q[0m     Say nothing at all.       
+
+[1mFILES[0m
+       [4mnotes.txt[0m
+              A list of notes.
+:
+== search
+       [1m-a[0m     Show all [7mlines[0m, including the empty ones.                         
+
+       [1m-n[0m [4mcount[0m
+              Stop after [4mcount[0m [7mlines[0m.  The default is ten.                      
+
+       [1m-q[0m     Say nothing at all.       
+
+[1mFILES[0m
+       [4mnotes.txt[0m
+              A list of notes.
+
+       [4mweather.txt[0m
+              A made-up weather diary with one hundred and fifty [7mlines[0m.         
+
+[1mEXAMPLES[0m
+       Show five [7mlines[0m of the diary:    
+
+              demo -n 5 weather.txt
+
+       Show everything, quietly:
+
+              demo -a -q notes.txt
+
+:
+== quit
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ echo before            
+before
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ man ./demo.1           
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

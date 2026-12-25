@@ -1,0 +1,75 @@
+== open
+top - 10:00:00 up  2:37,  0 user,  load average: 0.12, 0.18, 0.09
+Tasks:  18 total,   1 running,  17 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.2 sy,  0.0 ni, 99.7 id,  0.0 wa,  0.0 hi,  0.1 si,  0.0 st
+MiB Mem :  12288.0 total,  10751.4 free,   1345.6 used,    458.4 buff/cache
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.  10942.4 avail Mem
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+ 115690 tester    20   0    2588   2012   1508 S   0.5   0.0   0:00.03 bash
+    863 root      20   0    6640   4936   4020 S   0.0   0.0   0:00.01 sshd
+      1 root      20   0    6640   4772   3844 S   0.0   0.0   0:00.06 sshd
+    866 tester    20   0    6064   5716   3132 S   0.0   0.0   0:00.04 fish
+    865 tester    20   0    6888   4248   3084 S   0.0   0.0   0:00.02 sshd
+    887 tester    20   0    6884   4192   3028 S   0.0   0.0   0:00.06 sshd
+    888 tester    20   0    6068   5772   3180 S   0.0   0.0   0:00.03 fish
+    892 root      20   0    6640   4916   3992 S   0.0   0.0   0:00.00 sshd
+    885 root      20   0    6640   4964   4040 S   0.0   0.0   0:00.00 sshd
+    894 tester    20   0    6884   4008   2844 S   0.0   0.0   0:00.05 sshd
+ 107318 tester    20   0    2328   1764   1516 S   0.0   0.0   0:00.01 bash
+    895 tester    20   0    6096   5744   3148 S   0.0   0.0   0:00.10 fish
+ 107349 tester    20   0    2348   1800   1512 S   0.0   0.0   0:00.15 bash
+ 115694 tester    20   0    2620   1892   1216 S   0.0   0.0   0:00.02 tmux: s+
+ 115695 tester    20   0    2648   2368   1724 S   0.0   0.0   0:00.00 bash
+ 115697 tester    20   0    7228   2296   1744 S   0.0   0.0   0:00.00 cat
+ 115763 tester    20   0    3648   3036   1128 R   0.0   0.0   0:00.00 top
+== color
+top - 10:00:01 up  2:37,  0 user,  load average: 0.12, 0.18, 0.09
+Tasks:  18 total,   2 running,  16 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  0.0 sy,  0.0 ni, 98.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  12288.0 total,  10747.7 free,   1349.3 used,    458.4 buff/cache
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.  10938.7 avail Mem
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0    6640   4772   3844 S   0.0   0.0   0:00.06 sshd
+    863 root      20   0    6640   4936   4020 S   0.0   0.0   0:00.01 sshd
+    865 tester    20   0    6888   4248   3084 S   0.0   0.0   0:00.02 sshd
+    866 tester    20   0    6064   5716   3132 S   0.0   0.0   0:00.04 fish
+    885 root      20   0    6640   4964   4040 S   0.0   0.0   0:00.00 sshd
+    887 tester    20   0    6884   4192   3028 S   0.0   0.0   0:00.06 sshd
+    888 tester    20   0    6068   5772   3180 S   0.0   0.0   0:00.03 fish
+    892 root      20   0    6640   4916   3992 S   0.0   0.0   0:00.00 sshd
+    894 tester    20   0    6884   4008   2844 S   0.0   0.0   0:00.05 sshd
+    895 tester    20   0    6096   5744   3148 S   0.0   0.0   0:00.10 fish
+ 107318 tester    20   0    2328   1764   1516 S   0.0   0.0   0:00.01 bash
+ 107349 tester    20   0    2348   1800   1512 S   0.0   0.0   0:00.15 bash
+ 115690 tester    20   0    2588   2012   1508 S   0.0   0.0   0:00.03 bash
+ 115694 tester    20   0    2620   1892   1216 S   0.0   0.0   0:00.02 tmux: s+
+ 115695 tester    20   0    2648   2368   1724 S   0.0   0.0   0:00.00 bash
+ 115697 tester    20   0    7228   2296   1744 S   0.0   0.0   0:00.00 cat
+ 115763 tester    20   0    3648   3036   1128 R   0.0   0.0   0:00.00 top
+== quit
+Tasks:  18 total,   2 running,  16 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  1.1 us,  0.0 sy,  0.0 ni, 98.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  12288.0 total,  10747.7 free,   1349.3 used,    458.4 buff/cache
+MiB Swap:   2048.0 total,   2048.0 free,      0.0 used.  10938.7 avail Mem
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0    6640   4772   3844 S   0.0   0.0   0:00.06 sshd
+    863 root      20   0    6640   4936   4020 S   0.0   0.0   0:00.01 sshd
+    865 tester    20   0    6888   4248   3084 S   0.0   0.0   0:00.02 sshd
+    866 tester    20   0    6064   5716   3132 S   0.0   0.0   0:00.04 fish
+    885 root      20   0    6640   4964   4040 S   0.0   0.0   0:00.00 sshd
+    887 tester    20   0    6884   4192   3028 S   0.0   0.0   0:00.06 sshd
+    888 tester    20   0    6068   5772   3180 S   0.0   0.0   0:00.03 fish
+    892 root      20   0    6640   4916   3992 S   0.0   0.0   0:00.00 sshd
+    894 tester    20   0    6884   4008   2844 S   0.0   0.0   0:00.05 sshd
+    895 tester    20   0    6096   5744   3148 S   0.0   0.0   0:00.10 fish
+ 107318 tester    20   0    2328   1764   1516 S   0.0   0.0   0:00.01 bash
+ 107349 tester    20   0    2348   1800   1512 S   0.0   0.0   0:00.15 bash
+ 115690 tester    20   0    2588   2012   1508 S   0.0   0.0   0:00.03 bash
+ 115694 tester    20   0    2620   1892   1216 S   0.0   0.0   0:00.02 tmux: s+
+ 115695 tester    20   0    2648   2368   1724 S   0.0   0.0   0:00.00 bash
+ 115697 tester    20   0    7228   2296   1744 S   0.0   0.0   0:00.00 cat
+ 115763 tester    20   0    3648   3036   1128 R   0.0   0.0   0:00.00 top
+demo@box:~/demo$

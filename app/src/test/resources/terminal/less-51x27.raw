@@ -1,0 +1,251 @@
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ echo before
+[?2004lbefore
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ less weather.txt
+[?2004l[?1049h[22;0;0t[27;1H[?1h=001  wind from the south, cloudy, 7 degrees
+002  wind from the east, rainy, 14 degrees
+003  wind from the west, windy, 21 degrees
+004  wind from the north, foggy, 28 degrees
+005  wind from the south, clear, 5 degrees
+006  wind from the east, cloudy, 12 degrees
+007  wind from the west, rainy, 19 degrees
+008  wind from the north, windy, 26 degrees
+009  wind from the south, foggy, 3 degrees, and thi s line keeps going well past the edge of the screen  so that the pager has to wrap it
+010  wind from the east, clear, 10 degrees
+011  wind from the west, cloudy, 17 degrees
+012  wind from the north, rainy, 24 degrees
+013  wind from the south, windy, 1 degrees
+014  wind from the east, foggy, 8 degrees
+015  wind from the west, clear, 15 degrees
+016  wind from the north, cloudy, 22 degrees
+017  wind from the south, rainy, 29 degrees
+018  wind from the east, windy, 6 degrees
+019  wind from the west, foggy, 13 degrees
+020  wind from the north, clear, 20 degrees
+021  wind from the south, cloudy, 27 degrees
+022  wind from the east, rainy, 4 degrees
+023  wind from the west, windy, 11 degrees
+024  wind from the north, foggy, 18 degrees
+[7mweather.txt[27m[K[K025  wind from the south, clear, 25 degrees
+026  wind from the east, cloudy, 2 degrees
+027  wind from the west, rainy, 9 degrees
+028  wind from the north, windy, 16 degrees
+029  wind from the south, foggy, 23 degrees, and th is line keeps going well past the edge of the scree n so that the pager has to wrap it
+030  wind from the east, clear, 0 degrees
+031  wind from the west, cloudy, 7 degrees
+032  wind from the north, rainy, 14 degrees
+033  wind from the south, windy, 21 degrees
+034  wind from the east, foggy, 28 degrees
+035  wind from the west, clear, 5 degrees
+036  wind from the north, cloudy, 12 degrees
+037  wind from the south, rainy, 19 degrees
+038  wind from the east, windy, 26 degrees
+039  wind from the west, foggy, 3 degrees
+040  wind from the north, clear, 10 degrees
+041  wind from the south, cloudy, 17 degrees
+042  wind from the east, rainy, 24 degrees
+043  wind from the west, windy, 1 degrees
+044  wind from the north, foggy, 8 degrees
+045  wind from the south, clear, 15 degrees
+046  wind from the east, cloudy, 22 degrees
+047  wind from the west, rainy, 29 degrees
+048  wind from the north, windy, 6 degrees
+:[K[K049  wind from the south, foggy, 13 degrees, and th is line keeps going well past the edge of the scree n so that the pager has to wrap it
+050  wind from the east, clear, 20 degrees
+051  wind from the west, cloudy, 27 degrees
+052  wind from the north, rainy, 4 degrees
+053  wind from the south, windy, 11 degrees
+054  wind from the east, foggy, 18 degrees
+055  wind from the west, clear, 25 degrees
+056  wind from the north, cloudy, 2 degrees
+057  wind from the south, rainy, 9 degrees
+058  wind from the east, windy, 16 degrees
+059  wind from the west, foggy, 23 degrees
+060  wind from the north, clear, 0 degrees
+061  wind from the south, cloudy, 7 degrees
+062  wind from the east, rainy, 14 degrees
+063  wind from the west, windy, 21 degrees
+064  wind from the north, foggy, 28 degrees
+065  wind from the south, clear, 5 degrees
+066  wind from the east, cloudy, 12 degrees
+067  wind from the west, rainy, 19 degrees
+068  wind from the north, windy, 26 degrees
+069  wind from the south, foggy, 3 degrees, and thi s line keeps going well past the edge of the screen  so that the pager has to wrap it
+070  wind from the east, clear, 10 degrees
+:[K[K[HM048  wind from the north, windy, 6 degrees
+[HM047  wind from the west, rainy, 29 degrees
+[HM046  wind from the east, cloudy, 22 degrees
+[HM045  wind from the south, clear, 15 degrees
+[HM044  wind from the north, foggy, 8 degrees
+[HM043  wind from the west, windy, 1 degrees
+[HM042  wind from the east, rainy, 24 degrees
+[HM041  wind from the south, cloudy, 17 degrees
+[HM040  wind from the north, clear, 10 degrees
+[HM039  wind from the west, foggy, 3 degrees
+[HM038  wind from the east, windy, 26 degrees
+[HM037  wind from the south, rainy, 19 degrees
+[HM036  wind from the north, cloudy, 12 degrees
+[HM035  wind from the west, clear, 5 degrees
+[HM034  wind from the east, foggy, 28 degrees
+[HM033  wind from the south, windy, 21 degrees
+[HM032  wind from the north, rainy, 14 degrees
+[HM031  wind from the west, cloudy, 7 degrees
+[HM030  wind from the east, clear, 0 degrees
+[HMn so that the pager has to wrap it
+[HMis line keeps going well past the edge of the scree[HM029  wind from the south, foggy, 23 degrees, and th[HM028  wind from the north, windy, 16 degrees
+[HM027  wind from the west, rainy, 9 degrees
+[HM026  wind from the east, cloudy, 2 degrees
+[HM025  wind from the south, clear, 25 degrees
+[27;1H[K:[K[K [KESCESC[KOO[KBB[K049  wind from the south, foggy, 13 degrees, and th :[K[K [KESCESC[KOO[KBB[Kis line keeps going well past the edge of the scree :[K[K [KESCESC[KOO[KBB[Kn so that the pager has to wrap it
+:[K[K [KESCESC[KOO[KAA[K[HM027  wind from the west, rainy, 9 degrees
+[27;1H[K:[K[K [KESCESC[KOO[KAA[K[HM026  wind from the east, cloudy, 2 degrees
+[27;1H[K:[K[K [KESCESC[KOO[KAA[K[HM025  wind from the south, clear, 25 degrees
+[27;1H[K:[K[K [KESCESC[KOO[KAA[K[HM024  wind from the north, foggy, 18 degrees
+[27;1H[K:[K[K [KESCESC[KOO[KAA[K[HM023  wind from the west, windy, 11 degrees
+[27;1H[K:[K[K/[Kff[Koo[Kgg[Kgg[Kyy[K[1;1H[K023  wind from the west, windy, 11 degrees
+[2;1H[K024  wind from the north, foggy, 18 degrees
+[3;1H[K025  wind from the south, clear, 25 degrees
+[4;1H[K026  wind from the east, cloudy, 2 degrees
+[5;1H[K027  wind from the west, rainy, 9 degrees
+[6;1H[K028  wind from the north, windy, 16 degrees
+[7;1H[K029  wind from the south, foggy, 23 degrees, and th [8;1H[Kis line keeps going well past the edge of the scree [9;1H[Kn so that the pager has to wrap it
+[10;1H[K030  wind from the east, clear, 0 degrees
+[11;1H[K031  wind from the west, cloudy, 7 degrees
+[12;1H[K032  wind from the north, rainy, 14 degrees
+[13;1H[K033  wind from the south, windy, 21 degrees
+[14;1H[K034  wind from the east, foggy, 28 degrees
+[15;1H[K035  wind from the west, clear, 5 degrees
+[16;1H[K036  wind from the north, cloudy, 12 degrees
+[17;1H[K037  wind from the south, rainy, 19 degrees
+[18;1H[K038  wind from the east, windy, 26 degrees
+[19;1H[K039  wind from the west, foggy, 3 degrees
+[20;1H[K040  wind from the north, clear, 10 degrees
+[21;1H[K041  wind from the south, cloudy, 17 degrees
+[22;1H[K042  wind from the east, rainy, 24 degrees
+[23;1H[K043  wind from the west, windy, 1 degrees
+[24;1H[K044  wind from the north, foggy, 8 degrees
+[25;1H[K045  wind from the south, clear, 15 degrees
+[26;1H[K046  wind from the east, cloudy, 22 degrees
+[27;1H[1;1H[K023  wind from the west, windy, 11 degrees
+[2;1H[K024  wind from the north, [7mfoggy[27m, 18 degrees
+[3;1H[K025  wind from the south, clear, 25 degrees
+[4;1H[K026  wind from the east, cloudy, 2 degrees
+[5;1H[K027  wind from the west, rainy, 9 degrees
+[6;1H[K028  wind from the north, windy, 16 degrees
+[7;1H[K029  wind from the south, [7mfoggy[27m, 23 degrees, and th [8;1H[Kis line keeps going well past the edge of the scree [9;1H[Kn so that the pager has to wrap it
+[10;1H[K030  wind from the east, clear, 0 degrees
+[11;1H[K031  wind from the west, cloudy, 7 degrees
+[12;1H[K032  wind from the north, rainy, 14 degrees
+[13;1H[K033  wind from the south, windy, 21 degrees
+[14;1H[K034  wind from the east, [7mfoggy[27m, 28 degrees
+[15;1H[K035  wind from the west, clear, 5 degrees
+[16;1H[K036  wind from the north, cloudy, 12 degrees
+[17;1H[K037  wind from the south, rainy, 19 degrees
+[18;1H[K038  wind from the east, windy, 26 degrees
+[19;1H[K039  wind from the west, [7mfoggy[27m, 3 degrees
+[20;1H[K040  wind from the north, clear, 10 degrees
+[21;1H[K041  wind from the south, cloudy, 17 degrees
+[22;1H[K042  wind from the east, rainy, 24 degrees
+[23;1H[K043  wind from the west, windy, 1 degrees
+[24;1H[K044  wind from the north, [7mfoggy[27m, 8 degrees
+[25;1H[K045  wind from the south, clear, 15 degrees
+[26;1H[K046  wind from the east, cloudy, 22 degrees
+[27;1H047  wind from the west, rainy, 29 degrees
+:[K[K/[K048  wind from the north, windy, 6 degrees
+049  wind from the south, [7mfoggy[27m, 13 degrees, and th is line keeps going well past the edge of the scree n so that the pager has to wrap it
+050  wind from the east, clear, 20 degrees
+:[K[K...skipping...
+129  wind from the south, [7mfoggy[27m, 3 degrees, and thi s line keeps going well past the edge of the screen  so that the pager has to wrap it
+130  wind from the east, clear, 10 degrees
+131  wind from the west, cloudy, 17 degrees
+132  wind from the north, rainy, 24 degrees
+133  wind from the south, windy, 1 degrees
+134  wind from the east, [7mfoggy[27m, 8 degrees
+135  wind from the west, clear, 15 degrees
+136  wind from the north, cloudy, 22 degrees
+137  wind from the south, rainy, 29 degrees
+138  wind from the east, windy, 6 degrees
+139  wind from the west, [7mfoggy[27m, 13 degrees
+140  wind from the north, clear, 20 degrees
+141  wind from the south, cloudy, 27 degrees
+142  wind from the east, rainy, 4 degrees
+143  wind from the west, windy, 11 degrees
+144  wind from the north, [7mfoggy[27m, 18 degrees
+145  wind from the south, clear, 25 degrees
+146  wind from the east, cloudy, 2 degrees
+147  wind from the west, rainy, 9 degrees
+148  wind from the north, windy, 16 degrees
+149  wind from the south, [7mfoggy[27m, 23 degrees, and th is line keeps going well past the edge of the scree n so that the pager has to wrap it
+150  wind from the east, clear, 0 degrees
+[7m(END)[27m[K[K[H[2J[HM024  wind from the north, [7mfoggy[27m, 18 degrees
+[HM023  wind from the west, windy, 11 degrees
+[HM022  wind from the east, rainy, 4 degrees
+[HM021  wind from the south, cloudy, 27 degrees
+[HM020  wind from the north, clear, 20 degrees
+[HM019  wind from the west, [7mfoggy[27m, 13 degrees
+[HM018  wind from the east, windy, 6 degrees
+[HM017  wind from the south, rainy, 29 degrees
+[HM016  wind from the north, cloudy, 22 degrees
+[HM015  wind from the west, clear, 15 degrees
+[HM014  wind from the east, [7mfoggy[27m, 8 degrees
+[HM013  wind from the south, windy, 1 degrees
+[HM012  wind from the north, rainy, 24 degrees
+[HM011  wind from the west, cloudy, 17 degrees
+[HM010  wind from the east, clear, 10 degrees
+[HM so that the pager has to wrap it
+[HMs line keeps going well past the edge of the screen[HM009  wind from the south, [7mfoggy[27m, 3 degrees, and thi[HM008  wind from the north, windy, 26 degrees
+[HM007  wind from the west, rainy, 19 degrees
+[HM006  wind from the east, cloudy, 12 degrees
+[HM005  wind from the south, clear, 5 degrees
+[HM004  wind from the north, [7mfoggy[27m, 28 degrees
+[HM003  wind from the west, windy, 21 degrees
+[HM002  wind from the east, rainy, 14 degrees
+[HM001  wind from the south, cloudy, 7 degrees
+[27;1H[K:[K[K [KESCESC[K[[[K66[K~~[K025  wind from the south, clear, 25 degrees
+026  wind from the east, cloudy, 2 degrees
+027  wind from the west, rainy, 9 degrees
+028  wind from the north, windy, 16 degrees
+029  wind from the south, [7mfoggy[27m, 23 degrees, and th is line keeps going well past the edge of the scree n so that the pager has to wrap it
+030  wind from the east, clear, 0 degrees
+031  wind from the west, cloudy, 7 degrees
+032  wind from the north, rainy, 14 degrees
+033  wind from the south, windy, 21 degrees
+034  wind from the east, [7mfoggy[27m, 28 degrees
+035  wind from the west, clear, 5 degrees
+036  wind from the north, cloudy, 12 degrees
+037  wind from the south, rainy, 19 degrees
+038  wind from the east, windy, 26 degrees
+039  wind from the west, [7mfoggy[27m, 3 degrees
+040  wind from the north, clear, 10 degrees
+041  wind from the south, cloudy, 17 degrees
+042  wind from the east, rainy, 24 degrees
+043  wind from the west, windy, 1 degrees
+044  wind from the north, [7mfoggy[27m, 8 degrees
+045  wind from the south, clear, 15 degrees
+046  wind from the east, cloudy, 22 degrees
+047  wind from the west, rainy, 29 degrees
+048  wind from the north, windy, 6 degrees
+:[K[K049  wind from the south, [7mfoggy[27m, 13 degrees, and th is line keeps going well past the edge of the scree n so that the pager has to wrap it
+050  wind from the east, clear, 20 degrees
+051  wind from the west, cloudy, 27 degrees
+052  wind from the north, rainy, 4 degrees
+053  wind from the south, windy, 11 degrees
+054  wind from the east, [7mfoggy[27m, 18 degrees
+055  wind from the west, clear, 25 degrees
+056  wind from the north, cloudy, 2 degrees
+057  wind from the south, rainy, 9 degrees
+058  wind from the east, windy, 16 degrees
+059  wind from the west, [7mfoggy[27m, 23 degrees
+060  wind from the north, clear, 0 degrees
+:[K[K[HM036  wind from the north, cloudy, 12 degrees
+[HM035  wind from the west, clear, 5 degrees
+[HM034  wind from the east, [7mfoggy[27m, 28 degrees
+[HM033  wind from the south, windy, 21 degrees
+[HM032  wind from the north, rainy, 14 degrees
+[HM031  wind from the west, cloudy, 7 degrees
+[HM030  wind from the east, clear, 0 degrees
+[HMn so that the pager has to wrap it
+[HMis line keeps going well past the edge of the scree[HM029  wind from the south, [7mfoggy[27m, 23 degrees, and th[HM028  wind from the north, windy, 16 degrees
+[HM027  wind from the west, rainy, 9 degrees
+[HM026  wind from the east, cloudy, 2 degrees
+[HM025  wind from the south, clear, 25 degrees
+[27;1H[K:[K[K[?1l>[?1049l[23;0;0t[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ 

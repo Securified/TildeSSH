@@ -1,0 +1,336 @@
+== start
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+== ls
+demo@box:~/demo% echo hello world
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+
+== edit
+demo@box:~/demo% echo hello world
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+
+
+
+
+
+
+
+
+
+
+
+== long
+demo@box:~/demo% echo hello world
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one two three four five six s
+even eight nine ten eleven twelve thirteen fourteen
+ fifteen sixteen
+
+
+
+
+
+
+
+== long-edit
+demo@box:~/demo% echo hello world
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteen
+
+
+
+
+
+
+
+== ctrl-c
+demo@box:~/demo% echo hello world
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo%
+
+
+== menu
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-
+report-april.txt     report-june.txt
+report-february.txt  report-march.txt
+report-january.txt   report-may.txt
+== menu-move
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report-april.txt     report-june.txt
+report-february.txt  report-march.txt
+report-january.txt   report-may.txt
+== paste
+hello world
+demo@box:~/demo% ls
+ archive.tar.gz     report-february.txt
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report for january
+demo@box:~/demo% echo first line
+echo second line
+== pasted
+ box.sh             report-january.txt
+ build              report-june.txt
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report for january
+demo@box:~/demo% echo first line
+echo second line
+first line
+second line
+demo@box:~/demo%
+== no-newline
+ colors.sh          report-march.txt
+ demo.1             report-may.txt
+ docs               run.sh
+ edit.sh            src
+ notes.txt          start
+ picture.png        tmp
+ progress.sh       'two words.txt'
+ region.sh          weather.txt
+ report-april.txt
+demo@box:~/demo% echo hello big world
+hello big world
+demo@box:~/demo% echo one and a half two three four
+ five six seven eight nine ten eleven twelve thirte
+en fourteen fifteen sixteX
+one and a half two three four five six seven eight
+nine ten eleven twelve thirteen fourteen fifteen si
+xteX
+demo@box:~/demo% this line is given up
+demo@box:~/demo% cat report-january.txt
+report for january
+demo@box:~/demo% echo first line
+echo second line
+first line
+second line
+demo@box:~/demo% printf "no newline at the end"
+no newline at the end%
+demo@box:~/demo%
+== clear
+demo@box:~/demo%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

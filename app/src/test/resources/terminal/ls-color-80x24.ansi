@@ -1,0 +1,50 @@
+== long
+-rw-r--r-- 1 tester tester    2 Jan  2  2026  [1m[31marchive.tar.gz[0m
+-rwxr-xr-x 1 tester tester  941 Jan  2  2026  [1m[32mbox.sh[0m
+drwxr-xr-x 2 tester tester 4096 Jan  2  2026  [1m[34mbuild[0m
+-rwxr-xr-x 1 tester tester 1076 Jan  2  2026  [1m[32mcolors.sh[0m
+-rw-r--r-- 1 tester tester  890 Jan  2  2026  demo.1
+drwxr-xr-x 2 tester tester 4096 Jan  2  2026  [1m[34mdocs[0m
+-rwxr-xr-x 1 tester tester 1545 Jan  2  2026  [1m[32medit.sh[0m
+-rw-r--r-- 1 tester tester  312 Jan  2  2026  notes.txt
+-rw-r--r-- 1 tester tester    2 Jan  2  2026  [1m[35mpicture.png[0m
+-rwxr-xr-x 1 tester tester  458 Jan  2  2026  [1m[32mprogress.sh[0m
+-rwxr-xr-x 1 tester tester  809 Jan  2  2026  [1m[32mregion.sh[0m
+-rw-r--r-- 1 tester tester   17 Jan  2  2026  report-april.txt
+-rw-r--r-- 1 tester tester   20 Jan  2  2026  report-february.txt
+-rw-r--r-- 1 tester tester   19 Jan  2  2026  report-january.txt
+-rw-r--r-- 1 tester tester   16 Jan  2  2026  report-june.txt
+-rw-r--r-- 1 tester tester   17 Jan  2  2026  report-march.txt
+-rw-r--r-- 1 tester tester   15 Jan  2  2026  report-may.txt
+-rwxr-xr-x 1 tester tester   23 Jan  2  2026  [1m[32mrun.sh[0m
+drwxr-xr-x 2 tester tester 4096 Jan  8 09:59  [1m[34msrc[0m
+lrwxrwxrwx 1 tester tester    6 Jan  2  2026  [1m[36mstart[0m -> [1m[32mrun.sh[0m
+drwxrwxrwt 2 tester tester 4096 Jan  2  2026  [30m[42mtmp[39m[49m                               
+-rw-r--r-- 1 tester tester    2 Jan  2  2026 'two words.txt'
+-rw-r--r-- 1 tester tester 7249 Jan  2  2026  weather.txt
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$    
+== columns
+-rw-r--r-- 1 tester tester  312 Jan  2  2026  notes.txt
+-rw-r--r-- 1 tester tester    2 Jan  2  2026  [1m[35mpicture.png[0m
+-rwxr-xr-x 1 tester tester  458 Jan  2  2026  [1m[32mprogress.sh[0m
+-rwxr-xr-x 1 tester tester  809 Jan  2  2026  [1m[32mregion.sh[0m
+-rw-r--r-- 1 tester tester   17 Jan  2  2026  report-april.txt
+-rw-r--r-- 1 tester tester   20 Jan  2  2026  report-february.txt
+-rw-r--r-- 1 tester tester   19 Jan  2  2026  report-january.txt
+-rw-r--r-- 1 tester tester   16 Jan  2  2026  report-june.txt
+-rw-r--r-- 1 tester tester   17 Jan  2  2026  report-march.txt
+-rw-r--r-- 1 tester tester   15 Jan  2  2026  report-may.txt
+-rwxr-xr-x 1 tester tester   23 Jan  2  2026  [1m[32mrun.sh[0m
+drwxr-xr-x 2 tester tester 4096 Jan  8 09:59  [1m[34msrc[0m
+lrwxrwxrwx 1 tester tester    6 Jan  2  2026  [1m[36mstart[0m -> [1m[32mrun.sh[0m
+drwxrwxrwt 2 tester tester 4096 Jan  2  2026  [30m[42mtmp[39m[49m                               
+-rw-r--r-- 1 tester tester    2 Jan  2  2026 'two words.txt'
+-rw-r--r-- 1 tester tester 7249 Jan  2  2026  weather.txt
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ ls --color=always -F   
+ [1m[31marchive.tar.gz[0m   [1m[32medit.sh[0m*           report-february.txt   [1m[34msrc[0m/                 
+ [1m[32mbox.sh[0m*          notes.txt          report-january.txt    [1m[36mstart[0m@               
+ [1m[34mbuild[0m/           [1m[35mpicture.png[0m        report-june.txt       [30m[42mtmp[39m[49m/                 
+ [1m[32mcolors.sh[0m*       [1m[32mprogress.sh[0m*       report-march.txt     'two words.txt'       
+ demo.1           [1m[32mregion.sh[0m*         report-may.txt        weather.txt          
+ [1m[34mdocs[0m/            report-april.txt   [1m[32mrun.sh[0m*                                    
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$    

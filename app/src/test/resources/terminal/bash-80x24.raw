@@ -1,0 +1,32 @@
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ echo hello world
+[?2004lhello world
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ ls
+[?2004l [0m[01;31marchive.tar.gz[0m   [01;32medit.sh[0m            report-february.txt   [01;34msrc[0m
+ [01;32mbox.sh[0m           notes.txt          report-january.txt    [01;36mstart[0m
+ [01;34mbuild[0m            [01;35mpicture.png[0m        report-june.txt       [30;42mtmp[0m
+ [01;32mcolors.sh[0m        [01;32mprogress.sh[0m        report-march.txt     'two words.txt'
+ demo.1           [01;32mregion.sh[0m          report-may.txt        weather.txt
+ [01;34mdocs[0m             report-april.txt   [01;32mrun.sh[0m
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ clear
+[?2004l[H[2J[3J[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ clear[3Plsecho hello worldbworldiworldgworld world[C
+[?2004lhello big world
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ echo one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Catwo three four five six seven eight nine ten eleven tw[1@e[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[Cntwo three four five six seven eight nine ten eleven t[1@w[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[Cdtwo three four five six seven eight nine ten eleven [1@t[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C two three four five six seven eight nine ten eleven[1@ [A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[Catwo three four five six seven eight nine ten eleve[1@n[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C two three four five six seven eight nine ten elev[1@e[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[Chtwo three four five six seven eight nine ten ele[1@v[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Catwo three four five six seven eight nine ten el[1@e[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cltwo three four five six seven eight nine ten e[1@l[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cftwo three four five six seven eight nine ten [1@e[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C two three four five six seven eight nine ten[1@ [A[1;32mdemo@box[0m:[1;34m~/demo[0m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[KX
+[?2004lone and a half two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteX
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ this line is given up^C[?2004l[?2004h[?2004l
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ cat report-
+report-april.txt     report-january.txt   report-march.txt
+report-february.txt  report-june.txt      report-may.txt
+[1;32mdemo@box[0m:[1;34m~/demo[0m$ cat report-march.txt 
+[?2004lreport for march
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ [7mecho first line[27m
+[7mecho second line[27m[A[1;32mdemo@box[0m:[1;34m~/demo[0m$ echo first line
+echo second line
+[?2004lfirst line
+second line
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ (reverse-i-search)`': [Kh': ec[7mh[27mo second linee': echo [7mhe[27mllo big world[1@l': echo [7mhel[27m^C[?2004l[?2004h[?2004l
+[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ printf "no newline at the end"
+[?2004lno newline at the end[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ 
+[?2004l[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ clear
+[?2004l[H[2J[3J[?2004h[1;32mdemo@box[0m:[1;34m~/demo[0m$ exit
+[?2004lexit

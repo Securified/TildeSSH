@@ -1,0 +1,196 @@
+== open
+[7m  GNU nano 8.0         notes.txt                   
+note 1: water the plants on day 3
+note 2: water the plants on day 6
+note 3: water the plants on day 9
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 6: water the plants on day 18
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 [7m[ Read 9 lines ][0m
+[7m^G[0m Help     [7m^O[0m Write Out[7m^F[0m Where Is [7m^K[0m Cut         
+[7m^X[0m Exit     [7m^R[0m Read File[7m^\[0m Replace  [7m^U[0m Paste       
+== typed
+[7m  GNU nano 8.0         notes.txt         Modified  
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 3: water the plants on day 9
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 6: water the plants on day 18
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[7m^G[0m Help     [7m^O[0m Write Out[7m^F[0m Where Is [7m^K[0m Cut         
+[7m^X[0m Exit     [7m^R[0m Read File[7m^\[0m Replace  [7m^U[0m Paste       
+== moved
+[7m  GNU nano 8.0         notes.txt         Modified  
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on day 21
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[7m^G[0m Help     [7m^O[0m Write Out[7m^F[0m Where Is [7m^K[0m Cut         
+[7m^X[0m Exit     [7m^R[0m Read File[7m^\[0m Replace  [7m^U[0m Paste       
+== search
+[7m  GNU nano 8.0         notes.txt         Modified  
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on [30m[103mday 21[39m[49m                 
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[7m^G[0m Help     [7m^O[0m Write Out[7m^F[0m Where Is [7m^K[0m Cut         
+[7m^X[0m Exit     [7m^R[0m Read File[7m^\[0m Replace  [7m^U[0m Paste       
+== sideways
+[7m  GNU nano 8.0         notes.txt         Modified  
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on
+
+
+
+
+
+[7m<[0mhile typingday 21                                 
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+
+[7m^G[0m Help     [7m^O[0m Write Out[7m^F[0m Where Is [7m^K[0m Cut         
+[7m^X[0m Exit     [7m^R[0m Read File[7m^\[0m Replace  [7m^U[0m Paste       
+== save-prompt
+[7m  GNU nano 8.0         notes.txt         Modified  
+buy some milk
+and breadnote 1: water the plants on day 3
+note 2: water the plants on day 6
+note 4: water the plants on day 12
+note 5: water the plants on day 15
+note 3: water the plants on day 9
+note 6: water the plants on day 18 at noon
+note 7: water the plants on
+
+
+
+
+
+[7m<[0mhile typingday 21                                 
+note 8: water the plants on day 24
+note 9: water the plants on day 27
+
+
+
+
+
+
+
+[7mSave modified buffer?                              
+[7m Y[0m Yes                                             
+[7m N[0m No           [7m^C[0m Cancel                          
+== quit
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ echo before                       
+before
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$ nano notes.txt                    
+[1m[32mdemo@box[0m:[1m[34m~/demo[0m$         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
