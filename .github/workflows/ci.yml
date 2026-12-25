@@ -1,0 +1,88 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      # Actions are pinned to full commit SHAs, not movable tags.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Invisible control characters can break file names and IDs. The .raw and .ansi recordings
+      # need them. Without -a, grep takes a file with a NUL for binary.
+      - name: Reject control characters in text files
+        # grep exits with 1 when nothing matches and with more when it fails.
+        run: |
+          status=0
+          grep -rlaP '[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]' --exclude-dir=.git --exclude='*.png' --exclude='*.jar' --exclude='*.raw' --exclude='*.ansi' . || status=$?
+          case "$status" in
+            0) echo "::error::Control characters found in the files listed above"; exit 1 ;;
+            1) ;;
+            *) exit "$status" ;;
+          esac
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17.0.19+10"
+
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          validate-wrappers: true
+
+      - name: Build, lint and test
+        run: ./gradlew --no-daemon assembleDebug assembleRelease lintDebug lintRelease testDebugUnitTest
+
+      - name: Check the release build is reproducible
+        run: |
+          sha256sum app/build/outputs/apk/release/app-release-unsigned.apk | tee first.sha
+          ./gradlew --no-daemon clean assembleRelease --no-build-cache
+          sha256sum -c first.sha
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: reports-and-unsigned-apk
+          path: |
+            app/build/reports/
+            app/build/outputs/apk/release/app-release-unsigned.apk
+          retention-days: 14
+
+  connected:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17.0.19+10"
+
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          validate-wrappers: true
+
+      - uses: ReactiveCircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        with:
+          api-level: 36
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          script: ./gradlew --no-daemon connectedDebugAndroidTest

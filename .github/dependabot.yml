@@ -1,0 +1,30 @@
+version: 2
+updates:
+  # Gradle pull requests fail CI until the update is reviewed and
+  # gradle/verification-metadata.xml is regenerated.
+  - package-ecosystem: gradle # also covers the Gradle wrapper
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    # Time for a bad release to be withdrawn before its checksums are pinned.
+    cooldown:
+      default-days: 7
+    # Keep AGP, kotlinx-coroutines, JSch and Bouncy Castle out of grouped updates
+    # so each gets its own PR for review.
+    groups:
+      androidx:
+        patterns: ["androidx.*"]
+      kotlin:
+        patterns: ["org.jetbrains.kotlin.*", "org.jetbrains.kotlin:*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
