@@ -25,7 +25,12 @@ jobs:
       - name: Check the tag matches versionName
         env:
           TAG: ${{ github.ref_name }}
-        run: grep -qF "versionName = \"${TAG#v}\"" app/build.gradle.kts || { echo "::error::$TAG doesn't match versionName"; exit 1; }
+        run: |
+          version=$(sed -n 's/^[[:space:]]*versionName = "\(.*\)"[[:space:]]*$/\1/p' app/build.gradle.kts)
+          if [ "$version" != "${TAG#v}" ]; then
+            echo "::error::$TAG doesn't match versionName ($version)"
+            exit 1
+          fi
 
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
@@ -38,8 +43,8 @@ jobs:
           validate-wrappers: true
           cache-disabled: true
 
-      - name: Build unsigned release APK
-        run: ./gradlew --no-daemon assembleRelease --no-build-cache
+      - name: Lint, test and build unsigned release APK
+        run: ./gradlew --no-daemon lintRelease testDebugUnitTest assembleRelease --no-build-cache
 
       - name: Checksum
         env:

@@ -33,6 +33,13 @@ class SettingsRepositoryTest {
             throw IOException("disk full")
     }
 
+    private class MemoryStore : DataStore<Preferences> {
+        private val state = kotlinx.coroutines.flow.MutableStateFlow<Preferences>(emptyPreferences())
+        override val data: Flow<Preferences> = state
+        override suspend fun updateData(transform: suspend (t: Preferences) -> Preferences): Preferences =
+            transform(state.value).also { state.value = it }
+    }
+
     private val unreadable = FakeStore(flow { throw IOException("unreadable") })
 
     @Test fun unreadableSettingsKeepAppLockOn() = runTest {
@@ -72,6 +79,15 @@ class SettingsRepositoryTest {
         repository.setFontSize(20)
         runCurrent()
         assertTrue(reported)
+    }
+
+    @Test fun resetToDefaultsClearsStoredValues() = runTest {
+        val repository = SettingsRepository(MemoryStore(), canLock = { true })
+        repository.setAppLock(true)
+        repository.setTheme(ThemeMode.DARK)
+        repository.setFontSize(20)
+        repository.resetToDefaults()
+        assertEquals(Settings(), repository.settings.first())
     }
 
     @Test fun damagedFileIsKeptAndReplacedWithAppLockOn() = runTest {

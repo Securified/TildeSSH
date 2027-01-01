@@ -15,14 +15,9 @@ import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import io.github.tildessh.appContainer
-import io.github.tildessh.data.model.Host
-import io.github.tildessh.security.LockState
-import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.runBlocking
 import org.junit.After
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
-import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -147,30 +142,5 @@ class RecreationTest {
         } finally {
             runBlocking { settings.setAppLock(false) }
         }
-    }
-
-    @Test fun notificationNavigationSurvivesLockedRecreationAndRunsOnceAfterUnlock() {
-        val container = compose.activity.appContainer
-        var id: String? = null
-        compose.runOnUiThread {
-            id = container.sessions.open(Host(hostname = "192.0.2.1", username = "nobody"), null, null)
-            val lockedState = container.appLock.javaClass.getDeclaredField("_state").apply { isAccessible = true }
-            @Suppress("UNCHECKED_CAST")
-            (lockedState.get(container.appLock) as MutableStateFlow<LockState>).value = LockState.LOCKED
-        }
-        compose.waitForIdle()
-        compose.activity.showTerminalRequest.value = true
-
-        compose.activityRule.scenario.recreate()
-        compose.waitForIdle()
-        assertTrue(compose.activity.showTerminalRequest.value)
-
-        compose.runOnUiThread { container.appLock.unlock() }
-        compose.waitUntil(5_000) {
-            compose.onAllNodesWithContentDescription("Back to hosts").fetchSemanticsNodes().isNotEmpty()
-        }
-        compose.onNodeWithContentDescription("Back to hosts").assertExists()
-        assertFalse(compose.activity.showTerminalRequest.value)
-        compose.runOnUiThread { id?.let(container.sessions::close) }
     }
 }

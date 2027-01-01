@@ -8,14 +8,16 @@ on:
   push:
     branches: [main]
     paths:
-      - gradle/libs.versions.toml
-      - gradle/wrapper/**
-      - gradle/verification-metadata.xml
+      - gradle/**
+      - '**/*.gradle.kts'
+      - gradle.properties
+      - .github/workflows/dependency-checksums.yml
   pull_request:
     paths:
-      - gradle/libs.versions.toml
-      - gradle/wrapper/**
-      - gradle/verification-metadata.xml
+      - gradle/**
+      - '**/*.gradle.kts'
+      - gradle.properties
+      - .github/workflows/dependency-checksums.yml
 
 permissions:
   contents: read

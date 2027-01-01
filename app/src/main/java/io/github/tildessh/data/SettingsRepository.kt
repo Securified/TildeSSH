@@ -99,6 +99,7 @@ class SettingsRepository(private val store: DataStore<Preferences>, private val 
 
     suspend fun setUngroupedCollapsed(collapsed: Boolean) = edit { it[UNGROUPED_COLLAPSED] = collapsed }
     suspend fun setHostSort(sort: HostSort) = edit { it[HOST_SORT] = sort.name }
+    suspend fun resetToDefaults() = edit { it.clear() }
 
     /** Reported and not thrown, which would crash the app and end every session. */
     private suspend fun edit(change: (MutablePreferences) -> Unit) {
