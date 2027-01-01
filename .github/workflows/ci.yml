@@ -64,7 +64,7 @@ jobs:
 
   connected:
     runs-on: ubuntu-26.04
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -79,13 +79,13 @@ jobs:
         with:
           validate-wrappers: true
 
+      - name: Allow KVM access
+        run: sudo chmod 666 /dev/kvm
+
       - uses: ReactiveCircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
-        env:
-          ANDROID_I_WANT_MY_TCG: "yes"
         with:
           api-level: 36
           target: google_apis
           arch: x86_64
           disable-animations: true
-          emulator-boot-timeout: 900
           script: ./gradlew --no-daemon connectedDebugAndroidTest
