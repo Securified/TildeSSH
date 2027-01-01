@@ -1,0 +1,81 @@
+name: Release build
+
+# Unsigned release build for a tag. Signing is done offline, so the key never
+# has to be stored on GitHub.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  unsigned-apk:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check the tag matches versionName
+        env:
+          TAG: ${{ github.ref_name }}
+        run: grep -qF "versionName = \"${TAG#v}\"" app/build.gradle.kts || { echo "::error::$TAG doesn't match versionName"; exit 1; }
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17.0.19+10" # same build as ci.yml
+
+      # No cache for release builds: start from a clean state.
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        with:
+          validate-wrappers: true
+          cache-disabled: true
+
+      - name: Build unsigned release APK
+        run: ./gradlew --no-daemon assembleRelease --no-build-cache
+
+      - name: Checksum
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          mkdir out
+          cp app/build/outputs/apk/release/app-release-unsigned.apk "out/tilde-${TAG#v}-unsigned.apk"
+          (cd out && sha256sum -- *.apk > SHA256SUMS)
+          {
+            echo '### Unsigned release APK'
+            echo '```'
+            cat out/SHA256SUMS
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: unsigned-release-apk
+          path: out/
+          retention-days: 90
+
+  # Kept separate with no checkout, so repo code never runs with these token permissions.
+  attest:
+    needs: unsigned-apk
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: unsigned-release-apk
+          path: out
+
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: out/*.apk
