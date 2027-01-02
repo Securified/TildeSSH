@@ -119,7 +119,7 @@ class SessionService : Service() {
         if (appContainer.currentSettings.value?.dynamicColor != false) {
             android.R.color.system_accent1_600
         } else {
-            R.color.ic_launcher_background
+            R.color.icon_background
         },
     )
 

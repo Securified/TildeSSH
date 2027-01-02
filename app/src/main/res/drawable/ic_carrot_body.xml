@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carrot body, tinted in Compose. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M7.75,6.3 Q14.95,8.28 17.68,15.24 Q15.16,17.44 12.44,19.01 L9.59,16.45 A1.48,1.48 0 0 0 7.61,18.66 L9.61,20.46 Q5.98,22.06 2.03,22.63 Q2.27,16.38 5.12,10.67 L8.26,13.5 A1.48,1.48 0 0 0 10.24,11.29 L6.61,8.02 Q7.15,7.15 7.75,6.3 Z"
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="0.74"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
