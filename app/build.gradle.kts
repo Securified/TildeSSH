@@ -33,7 +33,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Unsigned; signed locally after GitHub builds it.
+            // Unsigned; see docs/release.md.
         }
         // The release build signed with the debug key, for testing on a device.
         create("staging") {
@@ -59,7 +59,7 @@ android {
         warningsAsErrors = true
         checkDependencies = true
         checkReleaseBuilds = true
-        // Version bumps are handled separately.
+        // Version updates are handled by Dependabot.
         disable += setOf("GradleDependency", "NewerVersionAvailable", "AndroidGradlePluginVersion")
     }
 
