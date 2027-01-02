@@ -24,5 +24,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "TildeSSH"
+rootProject.name = "CarrotSSH"
 include(":app")

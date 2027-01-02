@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Window theme only; the UI is Compose Material 3. -->
-    <style name="Theme.Tilde" parent="android:Theme.DeviceDefault.DayNight">
+    <style name="Theme.Carrot" parent="android:Theme.DeviceDefault.DayNight">
         <item name="android:windowActionBar">false</item>
         <item name="android:windowNoTitle">true</item>
         <!-- Compose hands a password field's real text to the autofill service, which may offer to save

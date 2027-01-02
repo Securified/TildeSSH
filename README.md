@@ -1,4 +1,4 @@
-# Tilde SSH
+# Carrot SSH
 
 A small SSH client for Android with tabs, snippets and a full-color terminal.
 
@@ -60,9 +60,9 @@ Release APK signing certificate (SHA-256), for verifying downloads:
 
 ## License
 
-Copyright (C) 2026 Tilde SSH contributors
+Copyright (C) 2026 Carrot SSH contributors
 
-Tilde is free software: you can redistribute it and/or modify it under the terms
+Carrot SSH is free software: you can redistribute it and/or modify it under the terms
 of the [GNU General Public License](LICENSE), version 3 only (SPDX
 `GPL-3.0-only`). It comes with ABSOLUTELY NO WARRANTY. The third-party notices
 are in the app under Settings > About and in

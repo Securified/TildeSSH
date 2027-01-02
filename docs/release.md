@@ -20,7 +20,7 @@ release. The signing process trusts this tag.
 
 ```bash
 VERSION=1.0.0                                  # versionName
-git tag -a "v$VERSION" -m "Tilde SSH $VERSION"
+git tag -a "v$VERSION" -m "Carrot SSH $VERSION"
 git push origin "v$VERSION"
 ```
 
@@ -36,7 +36,7 @@ Before signing, confirm:
 - the tag is the same commit locally and on GitHub;
 - GitHub's build succeeded and its attestation matches the file, repository,
   workflow, tag and commit;
-- the APK is `io.github.tildessh` at the right version and isn't a debug build;
+- the APK is `app.carrotssh` at the right version and isn't a debug build;
 - after signing, the certificate matches the digest in the tagged README.
 
 Create a draft release with the signed APK, the GitHub-built unsigned APK,
@@ -56,8 +56,8 @@ attestation.
 The attestation covers the unsigned build, so verify that copy:
 
 ```bash
-gh attestation verify "tilde-$VERSION-unsigned.apk" -R Securified/TildeSSH \
-  --signer-workflow Securified/TildeSSH/.github/workflows/release.yml \
+gh attestation verify "carrotssh-$VERSION-unsigned.apk" -R Securified/CarrotSSH \
+  --signer-workflow Securified/CarrotSSH/.github/workflows/release.yml \
   --source-ref "refs/tags/v$VERSION" \
   --source-digest "$(git rev-parse "v$VERSION^{commit}")" \
   --deny-self-hosted-runners

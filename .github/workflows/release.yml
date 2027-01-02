@@ -51,7 +51,7 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: |
           mkdir out
-          cp app/build/outputs/apk/release/app-release-unsigned.apk "out/tilde-${TAG#v}-unsigned.apk"
+          cp app/build/outputs/apk/release/app-release-unsigned.apk "out/carrotssh-${TAG#v}-unsigned.apk"
           (cd out && sha256sum -- *.apk > SHA256SUMS)
           {
             echo '### Unsigned release APK'

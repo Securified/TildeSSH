@@ -1,10 +1,10 @@
 # JSch creates its algorithm, key and auth classes by name, with the no-arg constructor.
 -keep class com.jcraft.jsch.** { <init>(); }
 
-# Tilde's replacements for some of them (LimitedKdf.kt, LimitedSignatures.kt).
--keep class io.github.tildessh.core.ssh.Limited* { <init>(); }
+# Carrot's replacements for some of them (LimitedKdf.kt, LimitedSignatures.kt).
+-keep class app.carrotssh.core.ssh.Limited* { <init>(); }
 
-# Optional JSch integrations that Tilde doesn't ship.
+# Optional JSch integrations that Carrot doesn't ship.
 -dontwarn org.apache.logging.log4j.**
 -dontwarn org.slf4j.**
 -dontwarn com.sun.jna.**
