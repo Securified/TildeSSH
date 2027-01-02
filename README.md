@@ -1,4 +1,9 @@
-# Carrot SSH
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/readme-logo-dark.svg">
+    <img src="docs/images/readme-logo-light.svg" alt="Carrot SSH" width="420">
+  </picture>
+</p>
 
 A small SSH client for Android with tabs, snippets and a full-color terminal.
 
