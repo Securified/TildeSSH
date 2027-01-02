@@ -154,7 +154,10 @@ private fun AuthDialog(p: PendingPrompt.Auth, guard: DoubleTapGuard) {
                 }
             }
         },
-        confirmButton = { ConfirmButton(stringResource(R.string.action_ok), onClick = { submit() }) },
+        confirmButton = {
+            HideOverlays()
+            ConfirmButton(stringResource(R.string.action_ok), onClick = { submit() })
+        },
         dismissButton = { CancelButton(cancel) },
     )
 }
@@ -193,6 +196,7 @@ fun PasswordDialog(
             }
         },
         confirmButton = {
+            HideOverlays()
             ConfirmButton(stringResource(R.string.action_connect), onClick = { connect() }, enabled = password.text.isNotEmpty())
         },
         dismissButton = { CancelButton(onDismiss) },
