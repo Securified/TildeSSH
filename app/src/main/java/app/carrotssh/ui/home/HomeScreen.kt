@@ -105,7 +105,9 @@ import app.carrotssh.ui.loadErrorText
 import app.carrotssh.ui.statusText
 import app.carrotssh.ui.theme.Heights
 import app.carrotssh.ui.theme.IconSize
+import app.carrotssh.ui.theme.LocalAppDynamicColor
 import app.carrotssh.ui.theme.Spacing
+import app.carrotssh.ui.theme.carrotColors
 import kotlinx.coroutines.flow.drop
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -157,13 +159,29 @@ fun HomeScreen(
             } else {
                 TopAppBar(
                     title = {
-                        Icon(
-                            painterResource(R.drawable.ic_notification),
-                            contentDescription = stringResource(R.string.app_name),
+                        val appName = stringResource(R.string.app_name)
+                        val (body, leaf) = carrotColors(MaterialTheme.colorScheme, LocalAppDynamicColor.current)
+                        Box(
                             modifier = Modifier
                                 .size(IconSize.Standard)
-                                .semantics { heading() },
-                        )
+                                .clearAndSetSemantics {
+                                    contentDescription = appName
+                                    heading()
+                                },
+                        ) {
+                            Icon(
+                                painterResource(R.drawable.ic_carrot_body),
+                                contentDescription = null,
+                                modifier = Modifier.fillMaxSize(),
+                                tint = body,
+                            )
+                            Icon(
+                                painterResource(R.drawable.ic_carrot_leaf),
+                                contentDescription = null,
+                                modifier = Modifier.fillMaxSize(),
+                                tint = leaf,
+                            )
+                        }
                     },
                     actions = {
                         if (state.hasHosts) {

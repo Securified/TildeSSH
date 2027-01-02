@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher icon: the same in light and dark. -->
+    <color name="icon_background">#2A2A2A</color>
+    <color name="icon_frame">#F5F5F5</color>
+    <color name="icon_carrot">#EC7F37</color>
+    <color name="icon_leaf">#7FBF6A</color>
+</resources>

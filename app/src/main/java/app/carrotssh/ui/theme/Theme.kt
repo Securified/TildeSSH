@@ -8,6 +8,8 @@ import androidx.compose.material3.Shapes
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalContext
@@ -42,7 +44,9 @@ fun CarrotTheme(mode: ThemeMode, dynamicColor: Boolean, pureBlack: Boolean, cont
         else -> NeutralLightColors
     }
     val scheme = if (dark && pureBlack) base.withPureBlack() else base
-    MaterialTheme(colorScheme = scheme, shapes = CarrotShapes, content = content)
+    CompositionLocalProvider(LocalAppDynamicColor provides dynamicColor) {
+        MaterialTheme(colorScheme = scheme, shapes = CarrotShapes, content = content)
+    }
 }
 
 /** Containers are darkened rather than fixed grays, so they keep the dynamic color tint. */
@@ -66,6 +70,15 @@ internal fun Color.dimmed(keep: Float) = Color(red * keep, green * keep, blue * 
 /** The same for every wallpaper, so they keep their meaning. */
 val ColorScheme.good: Color get() = if (isDark()) Color(0xFF8FBF9A) else Color(0xFF3F6B4A)
 val ColorScheme.caution: Color get() = if (isDark()) Color(0xFFCDB26A) else Color(0xFF735B18)
+
+val LocalAppDynamicColor = staticCompositionLocalOf { false }
+
+/** The in-app carrot follows dynamic color when it is on; otherwise it keeps the fixed Carrot colors. */
+internal fun carrotColors(scheme: ColorScheme, dynamic: Boolean): Pair<Color, Color> {
+    if (dynamic) return scheme.primary to scheme.tertiary
+    val leaf = if (scheme.isDark()) Color(0xFF7FBF6A) else Color(0xFF3F7D3A)
+    return Color(0xFFEC7F37) to leaf
+}
 
 fun ColorScheme.isDark(): Boolean = background.luminance() < 0.5f
 
