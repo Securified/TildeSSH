@@ -171,11 +171,18 @@ private class JschConnection(
     }
 
     private inner class Sockets : SocketFactory {
-        override fun createSocket(host: String, port: Int) = Socket().also {
-            socket = it
-            // close() may have run before the socket was set. After this check it can close it.
-            checkOpen()
-            it.connect(InetSocketAddress(host, port), TIMEOUT_MS)
+        override fun createSocket(host: String, port: Int): Socket {
+            val created = Socket()
+            socket = created
+            try {
+                // close() may have run before the socket was set. After this check it can close it.
+                checkOpen()
+                created.connect(InetSocketAddress(host, port), TIMEOUT_MS)
+                return created
+            } catch (error: Throwable) {
+                runCatching { created.close() }
+                throw error
+            }
         }
 
         override fun getInputStream(socket: Socket): InputStream = socket.getInputStream()
@@ -255,6 +262,7 @@ private class JschConnection(
                 val password = request.password
                 if (!shown && password != null && !passwordSent && looksLikePassword(prompt[i])) {
                     passwordSent = true
+                    // JSch's keyboard-interactive API returns Strings, so this copy can't be wiped.
                     String(password)
                 } else {
                     asked = true

@@ -1,5 +1,8 @@
 package io.github.tildessh.ui
 
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
 import android.view.View
 import android.view.WindowManager
 import android.view.inputmethod.EditorInfo
@@ -283,6 +286,22 @@ fun SensitiveWindow() {
 fun HideOverlays() {
     val view = LocalView.current
     SideEffect { (view.parent as? DialogWindowProvider)?.window?.setHideOverlayWindows(true) }
+}
+
+/** Hides overlays while a sensitive field in the activity window has focus. */
+@Composable
+fun HideOverlaysWhileFocused(focused: Boolean) {
+    val window = LocalContext.current.findActivity()?.window
+    DisposableEffect(window, focused) {
+        if (focused) window?.setHideOverlayWindows(true)
+        onDispose { if (focused) window?.setHideOverlayWindows(false) }
+    }
+}
+
+private tailrec fun Context.findActivity(): Activity? = when (this) {
+    is Activity -> this
+    is ContextWrapper -> baseContext.findActivity()
+    else -> null
 }
 
 /**

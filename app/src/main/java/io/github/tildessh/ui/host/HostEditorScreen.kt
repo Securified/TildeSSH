@@ -44,6 +44,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
@@ -66,6 +67,7 @@ import io.github.tildessh.security.VaultFailure
 import io.github.tildessh.ui.AccessibilitySensitiveWindow
 import io.github.tildessh.ui.AppIcons
 import io.github.tildessh.ui.CardSection
+import io.github.tildessh.ui.HideOverlaysWhileFocused
 import io.github.tildessh.ui.LocalAppLocked
 import io.github.tildessh.ui.LocalSnackbar
 import io.github.tildessh.ui.PasswordField
@@ -108,6 +110,7 @@ fun HostEditorScreen(hostId: String?, onDone: () -> Unit, onManageKeys: () -> Un
     // For the fields where the next one isn't the next focusable.
     val portFocus = remember { FocusRequester() }
     val passwordFocus = remember { FocusRequester() }
+    var passwordFocused by remember { mutableStateOf(false) }
     val hostFocus = remember { FocusRequester() }
     val usernameFocus = remember { FocusRequester() }
     val portWidth = portFieldWidth()
@@ -143,6 +146,8 @@ fun HostEditorScreen(hostId: String?, onDone: () -> Unit, onManageKeys: () -> Un
             form.usernameError -> usernameFocus.requestFocus()
         }
     }
+
+    HideOverlaysWhileFocused(passwordFocused)
 
     Scaffold(
         topBar = {
@@ -259,6 +264,7 @@ fun HostEditorScreen(hostId: String?, onDone: () -> Unit, onManageKeys: () -> Un
                         modifier = Modifier
                             .weight(1f)
                             .padding(bottom = 12.dp)
+                            .onFocusChanged { passwordFocused = it.isFocused }
                             .focusRequester(passwordFocus),
                     )
                 }

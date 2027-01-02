@@ -60,6 +60,7 @@ import io.github.tildessh.ui.ConfirmButton
 import io.github.tildessh.ui.ConfirmDialog
 import io.github.tildessh.ui.DialogBody
 import io.github.tildessh.ui.EmptyState
+import io.github.tildessh.ui.HideOverlays
 import io.github.tildessh.ui.ListCard
 import io.github.tildessh.ui.ListError
 import io.github.tildessh.ui.LocalSnackbar
@@ -351,6 +352,7 @@ private fun PasteDialog(onDismiss: () -> Unit, onConfirm: (CharArray) -> Unit) {
             }
         },
         confirmButton = {
+            HideOverlays()
             ConfirmButton(
                 stringResource(R.string.action_next),
                 onClick = { onConfirm(key.takeChars()) },
@@ -404,6 +406,7 @@ private fun ImportDialog(
             }
         },
         confirmButton = {
+            HideOverlays()
             ConfirmButton(
                 stringResource(R.string.action_import),
                 onClick = { onConfirm(name.trim(), passphrase.takeChars().takeIf { it.isNotEmpty() }) },
