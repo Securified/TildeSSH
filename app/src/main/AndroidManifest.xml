@@ -14,7 +14,7 @@
         tools:node="remove" />
 
     <application
-        android:name=".TildeApplication"
+        android:name=".CarrotApplication"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:enableOnBackInvokedCallback="true"
@@ -22,7 +22,7 @@
         android:label="${appLabel}"
         android:memtagMode="async"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Tilde"
+        android:theme="@style/Theme.Carrot"
         android:usesCleartextTraffic="false">
 
         <activity

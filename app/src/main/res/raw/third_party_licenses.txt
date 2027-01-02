@@ -1,4 +1,4 @@
-# Third-party software in Tilde SSH, shown under Settings > About > Open-source licenses.
+# Third-party software in Carrot SSH, shown under Settings > About > Open-source licenses.
 # This file is the only list: the screen and the unit test rely on it.
 #
 # "@@ component <name>" starts a component. Its "key: value" lines run to the first blank

@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "io.github.tildessh"
+    namespace = "app.carrotssh"
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
@@ -15,19 +15,19 @@ android {
     }
 
     defaultConfig {
-        applicationId = "io.github.tildessh"
+        applicationId = "app.carrotssh"
         minSdk = 36
         targetSdk = 37
         versionCode = 1
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        manifestPlaceholders["appLabel"] = "Tilde SSH"
+        manifestPlaceholders["appLabel"] = "Carrot SSH"
     }
 
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
-            manifestPlaceholders["appLabel"] = "Tilde SSH d"
+            manifestPlaceholders["appLabel"] = "Carrot SSH d"
         }
         release {
             isMinifyEnabled = true
@@ -39,7 +39,7 @@ android {
         create("staging") {
             initWith(getByName("release"))
             applicationIdSuffix = ".staging"
-            manifestPlaceholders["appLabel"] = "Tilde SSH s"
+            manifestPlaceholders["appLabel"] = "Carrot SSH s"
             signingConfig = signingConfigs.getByName("debug")
             matchingFallbacks += "release"
         }

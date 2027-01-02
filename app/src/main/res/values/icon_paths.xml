@@ -3,6 +3,6 @@
 <resources>
     <string name="icon_title_bar" translatable="false">M37,34 H71 A7,7 0 0 1 78,41 V44 H30 V41 A7,7 0 0 1 37,34 Z</string>
     <string name="icon_window" translatable="false">M37,34 H71 A7,7 0 0 1 78,41 V67 A7,7 0 0 1 71,74 H37 A7,7 0 0 1 30,67 V41 A7,7 0 0 1 37,34 Z</string>
-    <string name="icon_tilde" translatable="false">M38,60 C41,53 45,53 48,58 C51,63 55,63 58,56</string>
+    <string name="icon_carrot" translatable="false">M38,60 C41,53 45,53 48,58 C51,63 55,63 58,56</string>
     <string name="icon_cursor" translatable="false">M63,65 H70</string>
 </resources>

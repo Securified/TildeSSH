@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Tilde SSH</string>
-    <string name="repository_url" translatable="false">https://github.com/Securified/TildeSSH</string>
+    <string name="app_name" translatable="false">Carrot SSH</string>
+    <string name="repository_url" translatable="false">https://github.com/Securified/CarrotSSH</string>
 
     <!-- Common actions -->
     <string name="action_back">Back</string>
@@ -27,7 +27,7 @@
 
     <!-- Above a saved list (hosts, SSH keys, snippets) whose file could not be fully read -->
     <string name="list_load_damaged">The file with this list was damaged, so some of it may be missing. A copy of the file was kept in the app\'s storage.</string>
-    <string name="list_load_unreadable">This list can\'t be read right now. Changes you make will be lost when Tilde SSH closes. Restart the phone and try again.</string>
+    <string name="list_load_unreadable">This list can\'t be read right now. Changes you make will be lost when Carrot SSH closes. Restart the phone and try again.</string>
 
     <!-- Session status -->
     <string name="status_connecting">Connecting…</string>
@@ -38,14 +38,14 @@
     <!-- Connection errors -->
     <string name="error_auth">Authentication failed. Check the username, password or key.</string>
     <string name="error_host_key">Host key not trusted. Connection cancelled.</string>
-    <string name="error_weak_host_key">The server\'s RSA host key is shorter than 2048 bits, so Tilde SSH can\'t trust it.</string>
-    <string name="error_host_key_too_big">The server\'s host key is too big to be a real one, so Tilde SSH can\'t trust it.</string>
+    <string name="error_weak_host_key">The server\'s RSA host key is shorter than 2048 bits, so Carrot SSH can\'t trust it.</string>
+    <string name="error_host_key_too_big">The server\'s host key is too big to be a real one, so Carrot SSH can\'t trust it.</string>
     <string name="error_unknown_host">Host not found. Check the address.</string>
     <string name="error_timeout">Connection timed out. Check the address, port and network.</string>
     <string name="error_refused">Connection refused. Is SSH running on that port?</string>
     <string name="error_no_network">No network route to the host.</string>
     <string name="error_connection_lost">Connection lost</string>
-    <string name="error_algorithms">The server only offers algorithms Tilde SSH refuses as insecure: %1$s</string>
+    <string name="error_algorithms">The server only offers algorithms Carrot SSH refuses as insecure: %1$s</string>
     <!-- %1$s is text the server sent -->
     <string name="error_disconnected">The server closed the connection and said: %1$s</string>
     <string name="error_other">Connection failed: %1$s</string>
@@ -208,7 +208,7 @@
     <string name="keys_type_ecdsa" translatable="false">ECDSA P-384</string>
     <string name="keys_type_ed25519" translatable="false">Ed25519</string>
     <string name="keys_type_rsa" translatable="false">RSA 4096</string>
-    <string name="keys_generated_default">Tilde SSH key</string>
+    <string name="keys_generated_default">Carrot SSH key</string>
     <string name="keys_import_file">Import from file</string>
     <string name="keys_paste">Paste private key</string>
     <string name="keys_paste_hint" translatable="false">-----BEGIN OPENSSH PRIVATE KEY-----</string>
@@ -216,13 +216,13 @@
     <string name="keys_imported_default">Imported key</string>
     <string name="keys_pasted_default">Pasted key</string>
     <string name="keys_passphrase">Key passphrase</string>
-    <string name="keys_passphrase_note">The key is stored decrypted inside Tilde SSH\'s hardware-backed vault.</string>
+    <string name="keys_passphrase_note">The key is stored decrypted inside Carrot SSH\'s hardware-backed vault.</string>
     <string name="keys_empty_title">No SSH keys yet</string>
     <string name="keys_empty_body">Generate one, then add its public key to your server\'s ~/.ssh/authorized_keys, or import a key you already use.</string>
     <string name="keys_saved">Key saved. Add its public key to your server\'s ~/.ssh/authorized_keys.</string>
     <string name="keys_wrong_passphrase">Wrong passphrase</string>
     <string name="keys_unsupported">Not a supported private key, or a damaged one. Use OpenSSH, PEM or PuTTY format (RSA, ECDSA or Ed25519).</string>
-    <string name="keys_costly_passphrase">This key\'s passphrase protection needs more time or memory than Tilde SSH allows. Save the key again with fewer rounds, for example ssh-keygen -p -a 100, or PuTTYgen\'s default settings.</string>
+    <string name="keys_costly_passphrase">This key\'s passphrase protection needs more time or memory than Carrot SSH allows. Save the key again with fewer rounds, for example ssh-keygen -p -a 100, or PuTTYgen\'s default settings.</string>
     <string name="keys_failed">Couldn\'t save the key</string>
     <string name="keys_delete_failed">Couldn\'t delete the key. Restart the app if its storage couldn\'t be read, then try again.</string>
     <string name="keys_storage_lost">Couldn\'t save the key: secure storage on this phone stopped working. Reset it in Settings > Security.</string>
@@ -231,7 +231,7 @@
     <string name="keys_copy">Copy public key</string>
     <string name="keys_share">Share public key</string>
     <string name="keys_rename_title">Rename key</string>
-    <string name="keys_rename_note">Changes only the name shown in Tilde SSH, not the comment in the public key.</string>
+    <string name="keys_rename_note">Changes only the name shown in Carrot SSH, not the comment in the public key.</string>
     <string name="keys_tap_to_copy">Tap to copy public key</string>
     <string name="keys_delete_title">Delete %1$s?</string>
     <string name="keys_delete_body">Hosts using this key will need another key or a password. This can\'t be undone.</string>
@@ -248,13 +248,13 @@
     <string name="known_hosts_remove_body">You\'ll be asked to verify this server\'s key the next time you connect.</string>
 
     <!-- Lock -->
-    <string name="lock_title">Tilde SSH is locked</string>
+    <string name="lock_title">Carrot SSH is locked</string>
     <string name="lock_unlock">Unlock</string>
-    <string name="lock_prompt_title">Unlock Tilde SSH</string>
+    <string name="lock_prompt_title">Unlock Carrot SSH</string>
     <string name="lock_biometric_none_enrolled">No fingerprint is set up on this phone, so your screen lock is used.</string>
     <string name="lock_biometric_unavailable">Fingerprint isn\'t available right now, so your screen lock is used. If this keeps happening, check that fingerprint unlock is allowed for apps in system settings.</string>
     <string name="lock_turned_off_title">App lock turned off</string>
-    <string name="lock_turned_off_body">This phone no longer has a screen lock, so nothing could unlock Tilde SSH. To use App lock again, set a screen lock, then turn App lock on in Settings.</string>
+    <string name="lock_turned_off_body">This phone no longer has a screen lock, so nothing could unlock Carrot SSH. To use App lock again, set a screen lock, then turn App lock on in Settings.</string>
 
     <!-- Messages -->
     <string name="message_key_missing">This host\'s SSH key was deleted. Edit the host to choose another.</string>
@@ -274,7 +274,7 @@
 
     <!-- Reset of secure storage, offered when its Keystore key can never be used again -->
     <string name="reset_confirm_title">Reset secure storage?</string>
-    <string name="reset_confirm_body">This phone can no longer unlock the passwords and private keys saved in Tilde SSH. Resetting deletes them so new ones can be saved. Your hosts, public keys and settings stay. This can\'t be undone.</string>
+    <string name="reset_confirm_body">This phone can no longer unlock the passwords and private keys saved in Carrot SSH. Resetting deletes them so new ones can be saved. Your hosts, public keys and settings stay. This can\'t be undone.</string>
     <string name="reset_running">Resetting secure storage…</string>
     <string name="reset_failed_title">Couldn\'t reset secure storage</string>
     <string name="reset_failed_body">No saved hosts or keys were changed. Try again, or restart the phone first.</string>
@@ -296,14 +296,14 @@
     <string name="settings_reset_summary">Saved passwords and private keys can\'t be unlocked on this phone any more, and new ones can\'t be saved. Tap to start over.</string>
     <string name="settings_reset_cleanup_summary">The new secure-storage key is ready, but old secrets still need to be removed. Tap to finish cleanup.</string>
     <string name="settings_app_lock">App lock</string>
-    <string name="settings_app_lock_summary">Require fingerprint or screen lock to open Tilde SSH</string>
+    <string name="settings_app_lock_summary">Require fingerprint or screen lock to open Carrot SSH</string>
     <string name="settings_app_lock_confirm">Confirm to turn on App lock</string>
     <string name="settings_app_lock_confirm_off">Confirm to turn off App lock</string>
     <string name="settings_app_lock_confirm_later">Confirm to lock later</string>
     <string name="settings_app_lock_needs_screen_lock">Set a screen lock on this phone first.</string>
     <string name="settings_lock_after">Lock after</string>
     <string name="settings_block_screenshots">Block screenshots</string>
-    <string name="settings_block_screenshots_summary">Hide Tilde SSH from screenshots, screen recording and recent apps</string>
+    <string name="settings_block_screenshots_summary">Hide Carrot SSH from screenshots, screen recording and recent apps</string>
     <string name="settings_idle">Disconnect idle sessions</string>
     <string name="settings_idle_off">Never</string>
     <string name="settings_appearance">Appearance</string>
@@ -331,7 +331,7 @@
     <string name="settings_oss_licenses">Open-source licenses</string>
 
     <!-- Licenses screen -->
-    <string name="app_copyright" translatable="false">Copyright (C) 2026 Tilde SSH contributors</string>
+    <string name="app_copyright" translatable="false">Copyright (C) 2026 Carrot SSH contributors</string>
     <string name="license_gpl">GNU General Public License, version 3 only</string>
     <string name="license_no_warranty">This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you are welcome to redistribute it under the terms of the GNU General Public License, version 3 only.</string>
     <!-- %1$s = a library version, or a list of them. -->
