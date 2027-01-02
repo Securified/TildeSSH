@@ -12,21 +12,21 @@
         android:scaleY="0.75"
         android:translateY="-2">
         <path
-            android:pathData="M41.24,36.89 Q62.85,42.85 71.04,63.71 Q63.48,70.32 55.32,75.04 L46.78,67.35 A4.45,4.45 0 0 0 40.82,73.97 L46.82,79.37 Q35.95,84.18 24.1,85.89 Q24.82,67.14 33.36,50.02 L42.77,58.49 A4.45,4.45 0 0 0 48.73,51.87 L37.82,42.05 Q39.44,39.45 41.24,36.89 Z"
+            android:pathData="@string/icon_carrot_body"
             android:fillColor="#FFFFFF"
             android:strokeColor="#FFFFFF"
             android:strokeWidth="2.23"
             android:strokeLineCap="round"
             android:strokeLineJoin="round" />
         <path
-            android:pathData="M54.91,26.71 L77.75,26.3 L79.74,49.06"
+            android:pathData="@string/icon_carrot_leaf"
             android:strokeColor="#FFFFFF"
             android:strokeWidth="10.58"
             android:strokeLineCap="round"
             android:strokeLineJoin="round" />
     </group>
     <path
-        android:pathData="M66,75 H77"
+        android:pathData="@string/icon_cursor"
         android:strokeColor="#FFFFFF"
         android:strokeWidth="4.8"
         android:strokeLineCap="round"
